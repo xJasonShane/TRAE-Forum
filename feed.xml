@@ -5,7 +5,23 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sun, 29 Nov 2026 06:40:07 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 16:50:39 +0000</lastBuildDate>
+<item>
+<title>终究还是跨出了那一步，如今售卖成品图已无前路，我还是要走上售卖工作流的道路了</title>
+<link>https://forum.trae.cn/t/topic/606566</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606566</guid>
+<pubDate>Sun, 29 Nov 2026 10:19:08 +0000</pubDate>
+<category>互动交流</category>
+<description>以前我和大部分aigc作者一样的思路，不到万不得已，不要去卖工作流，因为这是最后的底线，工作流公开了，就相当于壁垒只剩下提示词和经验思路了，但随着路越走越窄，以及自回归模型和扩散模型这两年以来的互相追逐，扩散模型已显疲态，技术与经验变现只剩…</description>
+</item>
+<item>
+<title>又有积分快到期了</title>
+<link>https://forum.trae.cn/t/topic/606517</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606517</guid>
+<pubDate>Sun, 29 Nov 2026 06:42:03 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</title>
 <link>https://forum.trae.cn/t/topic/606486</link>
@@ -489,31 +505,6 @@ Claude Ship 由已正式发布的 Code Review 和两个处于测试阶段的新�
 
 
 [ModelScope…</description>
-</item>
-<item>
-<title>Hy4-flash开源FP8与Base双版本，224B-A12B参数</title>
-<link>https://forum.trae.cn/t/topic/604550</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604550</guid>
-<pubDate>Wed, 18 Nov 2026 08:36:33 +0000</pubDate>
-<category>AI充电站</category>
-<description>Hy4 flash 现已开放权重，包括 Hy4 flash-FP8 和 Hy4 flash-Base。 
-224B（12B 激活），1M 上下文，原生多模态。 
-快速、高效，专为日常生产力打造。 
-现在它属于你了。敬请期待接下来推出的 Hy…</description>
-</item>
-<item>
-<title>同项目任务清单过多时导致启动加载时间过长并强制截断最新30个任务</title>
-<link>https://forum.trae.cn/t/topic/604500</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604500</guid>
-<pubDate>Wed, 18 Nov 2026 03:48:17 +0000</pubDate>
-<category>问题求助</category>
-<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
-
-TRAE CN 
-版本: 3.4.20 
-VSCode 版本: 1.107.1 
-提交: 28d26af97a603c458001613c87d6f16fc6098d0a 
-日期: 20…</description>
 </item>
 </channel>
 </rss>
