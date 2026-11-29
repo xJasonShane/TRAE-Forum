@@ -5,7 +5,16 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sat, 28 Nov 2026 23:29:45 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 06:40:07 +0000</lastBuildDate>
+<item>
+<title>MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</title>
+<link>https://forum.trae.cn/t/topic/606486</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606486</guid>
+<pubDate>Sun, 29 Nov 2026 03:13:34 +0000</pubDate>
+<category>AI充电站</category>
+<description>公众号： MiniMax Research：重新思考软件保护的新范式 
+MiniMax发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。</description>
+</item>
 <item>
 <title>AI编程就像一个潘多拉魔盒，一旦打开，便没有办法回头</title>
 <link>https://forum.trae.cn/t/topic/606381</link>
@@ -505,14 +514,6 @@ TRAE CN
 VSCode 版本: 1.107.1 
 提交: 28d26af97a603c458001613c87d6f16fc6098d0a 
 日期: 20…</description>
-</item>
-<item>
-<title>9小时47分钟，779.28积分，TRAE替我处理了40个缺陷类issue</title>
-<link>https://forum.trae.cn/t/topic/604473</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604473</guid>
-<pubDate>Wed, 18 Nov 2026 02:10:11 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
 </item>
 </channel>
 </rss>
