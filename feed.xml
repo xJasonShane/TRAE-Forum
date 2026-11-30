@@ -5,7 +5,40 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sun, 29 Nov 2026 23:51:49 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:21:24 +0000</lastBuildDate>
+<item>
+<title>TRAE宝会员限免3天，对话轮数500轮</title>
+<link>https://forum.trae.cn/t/topic/606719</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606719</guid>
+<pubDate>Mon, 30 Nov 2026 03:32:04 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>匿名模型HungerG已被阶跃星辰认领，确认为Step5早期版本，Step5正式版马上公布</title>
+<link>https://forum.trae.cn/t/topic/606716</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606716</guid>
+<pubDate>Mon, 30 Nov 2026 03:15:55 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>OpenGame——一款Super Game Agent</title>
+<link>https://forum.trae.cn/t/topic/606698</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606698</guid>
+<pubDate>Mon, 30 Nov 2026 02:31:47 +0000</pubDate>
+<category>AI充电站</category>
+<description>Github： nexu-io/opengame: The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn …</description>
+</item>
+<item>
+<title>GLM-5.5 计划年末发布，猜测2.8T参数量，不采用GLM-5.4的Loop循环架构</title>
+<link>https://forum.trae.cn/t/topic/606696</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606696</guid>
+<pubDate>Mon, 30 Nov 2026 02:28:08 +0000</pubDate>
+<category>AI充电站</category>
+<description>据 Macrostream 转述的高盛研报，智谱管理层表示，下一代旗舰模型 GLM-5.5 计划于年末发布，参数规模将达到当前 GLM-5.4 的四倍，预训练已完成，后训练进入最后阶段。 
+GLM-5.5 将采用全新架构，GLM-5.4 使…</description>
+</item>
 <item>
 <title>终究还是跨出了那一步，如今售卖成品图已无前路，我还是要走上售卖工作流的道路了</title>
 <link>https://forum.trae.cn/t/topic/606566</link>
@@ -465,46 +498,6 @@ Claude Ship 由已正式发布的 Code Review 和两个处于测试阶段的新�
 <category>AI充电站</category>
 <description>在刚刚，腾讯混元团队公开了社区网友提问及其团队的正面回复，结合国模开源发展趋势和期待，我个人认为以下信息值得我们关注。 
 注：以下内容均源自腾讯混元公开信息。</description>
-</item>
-<item>
-<title>用中文搜 140 万张免费像素图：pixel-search-zh</title>
-<link>https://forum.trae.cn/t/topic/604922</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604922</guid>
-<pubDate>Sat, 21 Nov 2026 04:52:55 +0000</pubDate>
-<category>AI充电站</category>
-<description>Github： nativejie/pixel-search-zh</description>
-</item>
-<item>
-<title>微信开源全模态模型系列WeMM-Video</title>
-<link>https://forum.trae.cn/t/topic/604915</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604915</guid>
-<pubDate>Sat, 21 Nov 2026 02:48:31 +0000</pubDate>
-<category>AI充电站</category>
-<description>腾讯以Apache 2.0协议在GitHub和Hugging Face开源中英双语全模态模型系列WeMM-Video。 
-系列包含2B、4B、9B稠密模型和35B-A3B混合专家模型，支持文本、图像、音频和视频输入，处理视频时可同时利用画面…</description>
-</item>
-<item>
-<title>数学家称与 Claude 合作证明黎曼猜想</title>
-<link>https://forum.trae.cn/t/topic/604914</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604914</guid>
-<pubDate>Sat, 21 Nov 2026 02:47:50 +0000</pubDate>
-<category>AI充电站</category>
-<description>数学家 Levent Alpöge 在个人网站发布说明，称与 Claude 模型合作发现了数论经典难题黎曼猜想的证明，并称方法可推广至广义黎曼猜想。 
-他称已把论证无假设地形式化为 Lean 代码，完整写出的证明稿超过 25 万页，目前放出…</description>
-</item>
-<item>
-<title>Hy4 正式开源，发布 System Card，770B-A49B</title>
-<link>https://forum.trae.cn/t/topic/604783</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604783</guid>
-<pubDate>Fri, 20 Nov 2026 04:03:42 +0000</pubDate>
-<category>AI充电站</category>
-<description>[GitHub] https://github.com/Tencent-Hunyuan/Hy4 
-
-
-[Hugging Face] https://huggingface.co/tencent/Hy4 
-
-
-[ModelScope…</description>
 </item>
 </channel>
 </rss>
