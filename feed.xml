@@ -5,7 +5,78 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 30 Nov 2026 07:21:24 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:00:47 +0000</lastBuildDate>
+<item>
+<title>Step-5基准测试评分(代理测试版，非官方版)</title>
+<link>https://forum.trae.cn/t/topic/606899</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606899</guid>
+<pubDate>Mon, 30 Nov 2026 12:35:33 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变</title>
+<link>https://forum.trae.cn/t/topic/606873</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606873</guid>
+<pubDate>Mon, 30 Nov 2026 11:12:39 +0000</pubDate>
+<category>AI充电站</category>
+<description>阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变。价目为输入（缓存命中）0.5 元/百万 Tokens、输入 10 元/百万 Tokens、输出 30 元/百万 Tokens。据介绍，Qwe…</description>
+</item>
+<item>
+<title>中国电信赠送11亿Xing-4.1-Preview模型token</title>
+<link>https://forum.trae.cn/t/topic/606869</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606869</guid>
+<pubDate>Mon, 30 Nov 2026 11:04:25 +0000</pubDate>
+<category>AI充电站</category>
+<description>领取网址： 天翼AI开放平台 
+  
+加上原有赠送1亿Token，共计11亿Token 
+  
+经过本地测试，该模型适合低强度项目，能力比 DeepSeek-V4-Flash-0731 稍强一点，不支持多模态，1M上下文，输出≤128K</description>
+</item>
+<item>
+<title>Step-5模型AA智能榜定榜分数公布，40分！从29分飞跃</title>
+<link>https://forum.trae.cn/t/topic/606835</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606835</guid>
+<pubDate>Mon, 30 Nov 2026 08:54:45 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>大的来了！阶跃星辰Step5正式版模型效果视频发布！！！</title>
+<link>https://forum.trae.cn/t/topic/606830</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606830</guid>
+<pubDate>Mon, 30 Nov 2026 08:46:28 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>虽然很不舍得，但今天是时候说再见了...</title>
+<link>https://forum.trae.cn/t/topic/606819</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606819</guid>
+<pubDate>Mon, 30 Nov 2026 08:25:57 +0000</pubDate>
+<category>互动交流</category>
+<description>认识大家真的很开心，这应该是我11月份最后1天在这里发帖了，谢谢大家这么久以来的陪伴 
+明天就是12月第一天了，哈哈哈哈哈哈 
+被骗的来报道</description>
+</item>
+<item>
+<title>阿里发布全双工实时语音模型 Qwen-Audio-3.1-Live</title>
+<link>https://forum.trae.cn/t/topic/606782</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606782</guid>
+<pubDate>Mon, 30 Nov 2026 07:31:17 +0000</pubDate>
+<category>AI充电站</category>
+<description>阿里 11 月 30 日发布面向实时通话与任务协作的全双工实时语音模型 Qwen-Audio-3.1-Live，支持边听、边说、边办事。模型采用 A/S 双流交错架构，语音前台负责倾听回应，后台可接入用户模型或业务系统做推理和工具调用，实时…</description>
+</item>
+<item>
+<title>火山引擎发布 Seed Audio 1.5：新增视频参考、6分钟生成与音频分轨</title>
+<link>https://forum.trae.cn/t/topic/606780</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606780</guid>
+<pubDate>Mon, 30 Nov 2026 07:30:34 +0000</pubDate>
+<category>AI充电站</category>
+<description>公众号： Seed Audio 1.5：看懂画面，更懂配音 
+火山引擎推出新一代音频创作模型 Seed Audio 1.5，首次支持视频参考输入，可根据画面生成匹配的对白、音效与音乐。单次生成时长从约2分钟提升至6分钟、最多支持6个声音参考…</description>
+</item>
 <item>
 <title>TRAE宝会员限免3天，对话轮数500轮</title>
 <link>https://forum.trae.cn/t/topic/606719</link>
@@ -417,87 +488,6 @@ Claude Ship 由已正式发布的 Code Review 和两个处于测试阶段的新�
 <category>互动交流</category>
 <description>今天GLM-5.4发布后，短短10小时，之前骂智谱骂到全家的人纷纷又过来赞美智谱，一顿鼓吹 
 为了博眼球也好。为了流量也罢，但这样双标下去的意义是啥呢，刚刚刷了一会小红书和b站。一群鼓吹智谱的账号点进去上一篇还是一片片辱骂，GLM群里同样，…</description>
-</item>
-<item>
-<title>GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</title>
-<link>https://forum.trae.cn/t/topic/605240</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605240</guid>
-<pubDate>Mon, 23 Nov 2026 10:17:07 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号：https://mp.weixin.qq.com/s/3mEIThoGiM6LhBAjUQAATw</description>
-</item>
-<item>
-<title>GLM-5.4确认TRAE day0，今晚期待一下</title>
-<link>https://forum.trae.cn/t/topic/605239</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605239</guid>
-<pubDate>Mon, 23 Nov 2026 10:11:51 +0000</pubDate>
-<category>互动交流</category>
-<description>信息源：智谱开放平台 
-与之前GLM-5.3 day0一致，公众号先发，凌晨day0，目前应该在适配中了</description>
-</item>
-<item>
-<title>GLM-5.4内测模型基准发布，正式版基准测试成绩等待官方发布</title>
-<link>https://forum.trae.cn/t/topic/605184</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605184</guid>
-<pubDate>Mon, 23 Nov 2026 06:50:34 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>GLM-5.4模型已上线智谱Coding Plan，旗舰原生多模态基座，预计近期开放API</title>
-<link>https://forum.trae.cn/t/topic/605155</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605155</guid>
-<pubDate>Mon, 23 Nov 2026 05:02:10 +0000</pubDate>
-<category>AI充电站</category>
-<description>内测群案例： 
-  
-作者：郅亚奕 
- 
-作者：zhongruan 
- 
-作者：王楠 
- 
-作者：dyl 
- 
-作者：pheglovog 
-此前Arena盲测竞技榜MC复刻： GLM-5.4-Preview路由强度测试</description>
-</item>
-<item>
-<title>GLM-5.4-Preview路由强度测试</title>
-<link>https://forum.trae.cn/t/topic/605077</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605077</guid>
-<pubDate>Sun, 22 Nov 2026 13:49:10 +0000</pubDate>
-<category>AI充电站</category>
-<description>MC游戏复刻测试(Arena盲测) 
-  
- 
- 
-在线地址： Voxelheim — Blocky Survival Sandbox</description>
-</item>
-<item>
-<title>确认AI突破数学难题：Lean 与 Mathlib 社区确认 Levent Alpöge 黎曼猜想证明正确</title>
-<link>https://forum.trae.cn/t/topic/605072</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605072</guid>
-<pubDate>Sun, 22 Nov 2026 12:23:17 +0000</pubDate>
-<category>AI充电站</category>
-<description>Lean 与 Mathlib 社区发表声明，确认斯坦福数学家 Levent Alpöge 的黎曼猜想证明正确。Alpöge 于 2026 年 11 月 20 日以 1700 万行 Lean 代码发布该证明，数十人独立运行得到相同结果，且验证…</description>
-</item>
-<item>
-<title>MiniMax老师，你可不能死啊</title>
-<link>https://forum.trae.cn/t/topic/605059</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605059</guid>
-<pubDate>Sun, 22 Nov 2026 12:17:01 +0000</pubDate>
-<category>互动交流</category>
-<description>7月18日你还能200+， MiniMax老师，请不要这样，MiniMax老师</description>
-</item>
-<item>
-<title>从腾讯混元团队的采访回答中，我们需要关注以下几个值得期待的信息！</title>
-<link>https://forum.trae.cn/t/topic/604936</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/604936</guid>
-<pubDate>Sat, 21 Nov 2026 08:27:04 +0000</pubDate>
-<category>AI充电站</category>
-<description>在刚刚，腾讯混元团队公开了社区网友提问及其团队的正面回复，结合国模开源发展趋势和期待，我个人认为以下信息值得我们关注。 
-注：以下内容均源自腾讯混元公开信息。</description>
 </item>
 </channel>
 </rss>
