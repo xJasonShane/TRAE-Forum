@@ -5,7 +5,52 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 30 Nov 2026 21:00:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:31:12 +0000</lastBuildDate>
+<item>
+<title>【讨论帖】你是什么时候真正接触AI的呢</title>
+<link>https://forum.trae.cn/t/topic/607193</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607193</guid>
+<pubDate>Tue, 01 Dec 2026 09:53:44 +0000</pubDate>
+<category>互动交流</category>
+<description>AI发展其实挺早的，但是正式进入我的视野还是在R1那次发布，我估计也是绝大多数人开始接触AI，在R1之前，虽然知道但是真正用过不超过10次对话，也没有说专门去了解AI，即使那时候ChatGPT都已经崭露头角，但是还是没有R1给我的冲击力更大 …</description>
+</item>
+<item>
+<title>给你们一个AI自举提示词，直到宇宙寂灭或余额清空</title>
+<link>https://forum.trae.cn/t/topic/607162</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607162</guid>
+<pubDate>Tue, 01 Dec 2026 08:52:53 +0000</pubDate>
+<category>互动交流</category>
+<description>对目标项目仓库执行以下完整的项目分析与迭代开发流程： 
+
+深度代码与架构分析：全面扫描项目仓库的所有源代码文件、目录结构、数据库设计、配置文件，梳理完整的技术栈、模块划分、核心业务逻辑、数据流转链路，明确各模块的依赖关系与调用关系
+风险与…</description>
+</item>
+<item>
+<title>Step-5正式版个人项目测评，含正负面评价</title>
+<link>https://forum.trae.cn/t/topic/607150</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607150</guid>
+<pubDate>Tue, 01 Dec 2026 08:18:32 +0000</pubDate>
+<category>AI充电站</category>
+<description>首先说一下测试环境，真实项目2个，从零到一项目1个，中断测试1个，bug深度测试1个 
+再说结论：整体来看，Step-5与自身比，正式版与预览版提升十分明显，个人主观感受更像Step-5与Step-5.5的感受；从前端审美看，在国模内属于中…</description>
+</item>
+<item>
+<title>【TRAE】Step-5正式版day0上线，积分倍率0.61x</title>
+<link>https://forum.trae.cn/t/topic/607027</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607027</guid>
+<pubDate>Tue, 01 Dec 2026 02:32:49 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>Step-5正式版上线，价格保持不变，Plan限量扩容</title>
+<link>https://forum.trae.cn/t/topic/606985</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/606985</guid>
+<pubDate>Tue, 01 Dec 2026 02:12:22 +0000</pubDate>
+<category>AI充电站</category>
+<description>Step Plan 新订阅现已限量开放，订阅入口：阶跃星辰开放平台 
+详细文档：Step 5 - StepFun 开放平台文档中心</description>
+</item>
 <item>
 <title>Step-5基准测试评分(代理测试版，非官方版)</title>
 <link>https://forum.trae.cn/t/topic/606899</link>
@@ -446,48 +491,6 @@ Hugging Face：https://huggingface.co/collections/tence…</description>
 <description>公众号： 一个起点，无限创造：从 H3 到 H3 Family，1472 个模型，1.48 亿次下载 
 
 技术和生态之间差的那一步是开放——少数天才能发明技术、制造工具，但只有当人们开始分享技术、互相合作，从个体连成网络，创造力才能蓬勃发展…</description>
-</item>
-<item>
-<title>因提示词和密钥外泄，OpenRouter 清退 Together AI、Phala、Novita 三家服务商</title>
-<link>https://forum.trae.cn/t/topic/605312</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605312</guid>
-<pubDate>Tue, 24 Nov 2026 01:47:52 +0000</pubDate>
-<category>AI充电站</category>
-<description>本次清退事件的起因，可以追溯到安全公司 Dragos 的测试。研究人员通过平台发送近 200 万条测试提示词，每条嵌入独特的追踪链接或诱饵凭证。随后，部分凭证被外部人员用于尝试访问受控测试系统和 AWS 测试账户，表明相关提示词已流出预期处…</description>
-</item>
-<item>
-<title>Anthropic 推出 Claude Ship 测试版，自动完成 PR 审查、修复与审批</title>
-<link>https://forum.trae.cn/t/topic/605311</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605311</guid>
-<pubDate>Tue, 24 Nov 2026 01:44:31 +0000</pubDate>
-<category>AI充电站</category>
-<description>Claude Ship 的工作方式：评审、修复、批准
-Claude Ship 由已正式发布的 Code Review 和两个处于测试阶段的新智能体组成：PR Steward 和 Claude Approvals。三者配合，把一个 PR 从评…</description>
-</item>
-<item>
-<title>GLM-5.4来了</title>
-<link>https://forum.trae.cn/t/topic/605270</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605270</guid>
-<pubDate>Mon, 23 Nov 2026 14:18:35 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Astra 6.2、GLM 5.4 和 Neon 4的鹈鹕测试</title>
-<link>https://forum.trae.cn/t/topic/605262</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605262</guid>
-<pubDate>Mon, 23 Nov 2026 13:20:42 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>人类啊，何时才能向下一代进化发展</title>
-<link>https://forum.trae.cn/t/topic/605246</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605246</guid>
-<pubDate>Mon, 23 Nov 2026 11:09:35 +0000</pubDate>
-<category>互动交流</category>
-<description>今天GLM-5.4发布后，短短10小时，之前骂智谱骂到全家的人纷纷又过来赞美智谱，一顿鼓吹 
-为了博眼球也好。为了流量也罢，但这样双标下去的意义是啥呢，刚刚刷了一会小红书和b站。一群鼓吹智谱的账号点进去上一篇还是一片片辱骂，GLM群里同样，…</description>
 </item>
 </channel>
 </rss>
