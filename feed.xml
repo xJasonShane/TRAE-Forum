@@ -5,7 +5,75 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 01 Dec 2026 10:31:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 10:30:22 +0000</lastBuildDate>
+<item>
+<title>简单总结一下今日论坛换新的变化</title>
+<link>https://forum.trae.cn/t/topic/607657</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607657</guid>
+<pubDate>Wed, 02 Dec 2026 08:41:55 +0000</pubDate>
+<category>互动交流</category>
+<description>虽然不少人整理了，但是我感觉还不全，当然我这份也不会全，只把我认为重要的放上去 
+首先是新增首页 
+  
+五大板块独立展示 
+ 
+独立贡献榜 
+ 
+底栏 
+ 
+便捷入口 
+ 
+功能变更类： 
+
+
+新增筛选最新回复与最新发布 
+  
+
+
+置顶…</description>
+</item>
+<item>
+<title>有多少人忽略了【代码审查报告】插件的便捷性~</title>
+<link>https://forum.trae.cn/t/topic/607635</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607635</guid>
+<pubDate>Wed, 02 Dec 2026 08:30:04 +0000</pubDate>
+<category>技巧分享</category>
+<description></description>
+</item>
+<item>
+<title>【国内先例】温碧霞数字形象正式入驻 RunningHub</title>
+<link>https://forum.trae.cn/t/topic/607570</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607570</guid>
+<pubDate>Wed, 02 Dec 2026 07:14:54 +0000</pubDate>
+<category>AI充电站</category>
+<description>演员温碧霞正式入驻 RunningHub，授权本人年轻时期的数字形象及声纹，由 RunningHub 合法合规地用于 AI 影视创作与互动内容开发。</description>
+</item>
+<item>
+<title>Amazon 发布首个开源权重模型 Ergo</title>
+<link>https://forum.trae.cn/t/topic/607501</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607501</guid>
+<pubDate>Wed, 02 Dec 2026 05:51:58 +0000</pubDate>
+<category>AI充电站</category>
+<description>Amazon 发布其首个自研开源权重模型 Ergo，开放权重已上架Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发…</description>
+</item>
+<item>
+<title>GLM-5.4 API上线智谱开放平台</title>
+<link>https://forum.trae.cn/t/topic/607487</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607487</guid>
+<pubDate>Wed, 02 Dec 2026 04:31:00 +0000</pubDate>
+<category>AI充电站</category>
+<description>在线体验：https://bigmodel.cn/trialcenter/modeltrial/chat?modelCode=glm-5.4
+定价详情：智谱丨BigModel 平台
+接口文档：https://docs.bigmodel.c…</description>
+</item>
+<item>
+<title>腾讯在单方面的开源模型也确实是领先的主力军</title>
+<link>https://forum.trae.cn/t/topic/607405</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/607405</guid>
+<pubDate>Wed, 02 Dec 2026 01:13:13 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>【讨论帖】你是什么时候真正接触AI的呢</title>
 <link>https://forum.trae.cn/t/topic/607193</link>
@@ -432,65 +500,6 @@ VSCode 版本: 1.107.1
 <pubDate>Wed, 25 Nov 2026 06:00:25 +0000</pubDate>
 <category>AI充电站</category>
 <description></description>
-</item>
-<item>
-<title>MiniMax H3家族日益壮大</title>
-<link>https://forum.trae.cn/t/topic/605423</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605423</guid>
-<pubDate>Tue, 24 Nov 2026 11:55:22 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>我的新小说已经送审，本地已经写完，开始签约审核</title>
-<link>https://forum.trae.cn/t/topic/605421</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605421</guid>
-<pubDate>Tue, 24 Nov 2026 11:44:56 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>混元翻译模型 Hy MT3 发布：面向真实场景优化，语种扩容，联合王者荣耀打磨游戏翻译</title>
-<link>https://forum.trae.cn/t/topic/605419</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605419</guid>
-<pubDate>Tue, 24 Nov 2026 11:19:48 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号：https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA 
-  
- 
- 
- 
- 
-
-Hugging Face：https://huggingface.co/collections/tence…</description>
-</item>
-<item>
-<title>TRAE社群+社区活动真是不带停的，说实话都参加不过来了</title>
-<link>https://forum.trae.cn/t/topic/605404</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605404</guid>
-<pubDate>Tue, 24 Nov 2026 09:07:54 +0000</pubDate>
-<category>互动交流</category>
-<description>:rofl: 
-以前我还记录一下各种活动，现在都记不过来了</description>
-</item>
-<item>
-<title>商汤开源SenseNova U1.6 ：8B 统一图像理解与生成，引入原生图像自修正</title>
-<link>https://forum.trae.cn/t/topic/605357</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605357</guid>
-<pubDate>Tue, 24 Nov 2026 05:37:21 +0000</pubDate>
-<category>AI充电站</category>
-<description>商汤日日新团队正式开源 SenseNova U1.6。U1.6 延续了 U 系列将图像理解与生成统一在同一个模型中的设计，进一步改善人像光影、插画笔触和海报版式，并首次为该系列的 8B 开源模型引入原生图像自修正。 
-开启后，模型会对照原始…</description>
-</item>
-<item>
-<title>MiniMax 发布 H3 Family 系列模型，H3 开源百日衍生模型达 1472 个、下载量超 1.48 亿次</title>
-<link>https://forum.trae.cn/t/topic/605349</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605349</guid>
-<pubDate>Tue, 24 Nov 2026 04:56:25 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号： 一个起点，无限创造：从 H3 到 H3 Family，1472 个模型，1.48 亿次下载 
-
-技术和生态之间差的那一步是开放——少数天才能发明技术、制造工具，但只有当人们开始分享技术、互相合作，从个体连成网络，创造力才能蓬勃发展…</description>
 </item>
 </channel>
 </rss>
