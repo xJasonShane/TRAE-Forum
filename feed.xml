@@ -5,7 +5,25 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 04 Dec 2026 08:54:45 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:51:41 +0000</lastBuildDate>
+<item>
+<title>这次不聊AI，聊聊现在我最怕的三件事</title>
+<link>https://forum.trae.cn/t/topic/609056</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609056</guid>
+<pubDate>Fri, 04 Dec 2026 11:45:51 +0000</pubDate>
+<category>互动交流</category>
+<description>深夜电话
+多年不联系的朋友突然联系
+挚友的渐行渐远</description>
+</item>
+<item>
+<title>其实平时用的也就那几个模型</title>
+<link>https://forum.trae.cn/t/topic/609011</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609011</guid>
+<pubDate>Fri, 04 Dec 2026 09:14:19 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>GLM-5.4 AA智能榜定榜分数42分</title>
 <link>https://forum.trae.cn/t/topic/608973</link>
@@ -450,23 +468,6 @@ GLM-5.5 将采用全新架构，GLM-5.4 使…</description>
 <pubDate>Sun, 29 Nov 2026 06:42:03 +0000</pubDate>
 <category>互动交流</category>
 <description></description>
-</item>
-<item>
-<title>MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</title>
-<link>https://forum.trae.cn/t/topic/606486</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606486</guid>
-<pubDate>Sun, 29 Nov 2026 03:13:34 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号： MiniMax Research：重新思考软件保护的新范式 
-MiniMax发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。</description>
-</item>
-<item>
-<title>AI编程就像一个潘多拉魔盒，一旦打开，便没有办法回头</title>
-<link>https://forum.trae.cn/t/topic/606381</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606381</guid>
-<pubDate>Sat, 28 Nov 2026 09:57:09 +0000</pubDate>
-<category>互动交流</category>
-<description>这两天在看Godot的合并质量，截至目前Godot仍然坚持0 AI编写代码，并且全部否决AI PR，这不是一种固执，而是他们清晰的知道，一旦使用了AI，那么这个项目就没有人类真正能够读懂了，后续遇到的问题只能一次又一次的借助AI来改，但，这…</description>
 </item>
 </channel>
 </rss>
