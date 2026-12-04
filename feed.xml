@@ -5,7 +5,120 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 03 Dec 2026 14:49:40 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:54:45 +0000</lastBuildDate>
+<item>
+<title>GLM-5.4 AA智能榜定榜分数42分</title>
+<link>https://forum.trae.cn/t/topic/608973</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608973</guid>
+<pubDate>Fri, 04 Dec 2026 08:38:44 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>【技术文档解析】开放权重模型的新打法：MiniMax-M4 用 MSA2 + 28 个 RL 专家冲击 Agent 前沿</title>
+<link>https://forum.trae.cn/t/topic/608925</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608925</guid>
+<pubDate>Fri, 04 Dec 2026 06:22:23 +0000</pubDate>
+<category>AI充电站</category>
+<description>MiniMax 发布了 MiniMax-M4 技术报告。先看核心规格： 
+
+
+开放权重、原生多模态 MoE 模型 
+
+
+总参数 2.74T 
+
+
+每 token 激活 66B 
+
+
+1M-token 上下文窗口 
+
+
+但 M4 的重点不只是…</description>
+</item>
+<item>
+<title>Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行</title>
+<link>https://forum.trae.cn/t/topic/608920</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608920</guid>
+<pubDate>Fri, 04 Dec 2026 06:07:14 +0000</pubDate>
+<category>AI充电站</category>
+<description>Qwen4 35B-A3B 现在可以在本地运行了！:sparkles: 
+通过 Unsloth Dynamic GGUF，在 18GB 内存上运行。 
+Qwen4-35B 是目前同尺寸中最强的模型。我们还上传了 MLX 量化版本。通过…</description>
+</item>
+<item>
+<title>腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver</title>
+<link>https://forum.trae.cn/t/topic/608918</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608918</guid>
+<pubDate>Fri, 04 Dec 2026 06:06:09 +0000</pubDate>
+<category>AI充电站</category>
+<description>公众号： Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手</description>
+</item>
+<item>
+<title>我的站点更改三级域名时，开启大写模式会出现双重字母</title>
+<link>https://forum.trae.cn/t/topic/608916</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608916</guid>
+<pubDate>Fri, 04 Dec 2026 05:55:14 +0000</pubDate>
+<category>问题求助</category>
+<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
+
+TRAE CN 
+版本: 3.4.28 
+VSCode 版本: 1.107.1 
+提交: 777b105d1500f5cc141703b7558c530188658a27 
+日期: 20…</description>
+</item>
+<item>
+<title>【转】TRAE x MiniMax-M4创作挑战｜独家限免中！</title>
+<link>https://forum.trae.cn/t/topic/608872</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608872</guid>
+<pubDate>Fri, 04 Dec 2026 04:10:29 +0000</pubDate>
+<category>互动交流</category>
+<description>小红书原链接：25 【TRAE x MiniMax-M4创作挑战｜独家限免中！ - TRAE | 小红书 - 你的生活兴趣社区】 :laughing: LwzvNmPhZzB1B8X :laughing: 小红书 - 你的生活兴趣社区 
+M…</description>
+</item>
+<item>
+<title>内置M4疑似扩容，排队速度大幅度增加</title>
+<link>https://forum.trae.cn/t/topic/608865</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608865</guid>
+<pubDate>Fri, 04 Dec 2026 03:38:04 +0000</pubDate>
+<category>互动交流</category>
+<description>今天8点至11点均速为1分钟~2分钟1人 
+目前速度极快，平均3秒40人左右</description>
+</item>
+<item>
+<title>M4在Agent能力盲测榜登顶开源第一</title>
+<link>https://forum.trae.cn/t/topic/608845</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608845</guid>
+<pubDate>Fri, 04 Dec 2026 02:38:20 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>Qwen4-35B-A3B正式开源！</title>
+<link>https://forum.trae.cn/t/topic/608838</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608838</guid>
+<pubDate>Fri, 04 Dec 2026 02:14:08 +0000</pubDate>
+<category>AI充电站</category>
+<description>Qwen4-35B-A3B采用Qwen4新一代架构，原生多模态，支持百万上下文。新模型性能增强，推理速度更快，每次推理仅激活3B，部分能力即可媲美千亿参数的Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的Inkling2…</description>
+</item>
+<item>
+<title>TRAE day0上线MiniMax-M4，0.37x超高性价比模型登场</title>
+<link>https://forum.trae.cn/t/topic/608726</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608726</guid>
+<pubDate>Thu, 03 Dec 2026 15:56:42 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>MiniMax-M4基准测试已出</title>
+<link>https://forum.trae.cn/t/topic/608718</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/608718</guid>
+<pubDate>Thu, 03 Dec 2026 15:26:45 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>MiniMax-M4正式发布，3T旗舰模型登场</title>
 <link>https://forum.trae.cn/t/topic/608665</link>
@@ -354,105 +467,6 @@ MiniMax发布对内部最智能模型逆向工程能力的内部评估报告，�
 <pubDate>Sat, 28 Nov 2026 09:57:09 +0000</pubDate>
 <category>互动交流</category>
 <description>这两天在看Godot的合并质量，截至目前Godot仍然坚持0 AI编写代码，并且全部否决AI PR，这不是一种固执，而是他们清晰的知道，一旦使用了AI，那么这个项目就没有人类真正能够读懂了，后续遇到的问题只能一次又一次的借助AI来改，但，这…</description>
-</item>
-<item>
-<title>DeepSeek 9大开源仓库已进行版本更新，明确新模型即将上线！</title>
-<link>https://forum.trae.cn/t/topic/606332</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606332</guid>
-<pubDate>Sat, 28 Nov 2026 06:06:10 +0000</pubDate>
-<category>互动交流</category>
-<description>预计下周之内出现新模型发布</description>
-</item>
-<item>
-<title>IDE板块SOLO模式重启概率性强制打开插件市场页面</title>
-<link>https://forum.trae.cn/t/topic/606305</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606305</guid>
-<pubDate>Sat, 28 Nov 2026 02:10:06 +0000</pubDate>
-<category>问题求助</category>
-<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
-
-TRAE CN 
-版本: 3.4.25 
-VSCode 版本: 1.107.1 
-提交: 798a733b4719fdc79dfaa1915bba53f0b4f081c3 
-日期: 20…</description>
-</item>
-<item>
-<title>Hy-MT3-30B-A3B 现已在 GGUF 中提供 🚀</title>
-<link>https://forum.trae.cn/t/topic/606209</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606209</guid>
-<pubDate>Fri, 27 Nov 2026 11:15:23 +0000</pubDate>
-<category>AI充电站</category>
-<description>Hugging Face：tencent/Hy-MT3-30B-A3B-GGUF · Hugging Face</description>
-</item>
-<item>
-<title>百度ERNIE 5.5 Flash Preview智能榜分数已出：31分</title>
-<link>https://forum.trae.cn/t/topic/606208</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606208</guid>
-<pubDate>Fri, 27 Nov 2026 11:09:14 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>智谱员工否认GLM-5.5将推迟发布</title>
-<link>https://forum.trae.cn/t/topic/606194</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606194</guid>
-<pubDate>Fri, 27 Nov 2026 10:40:17 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>DeepSeek三大开源仓库出现同步提交</title>
-<link>https://forum.trae.cn/t/topic/606192</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606192</guid>
-<pubDate>Fri, 27 Nov 2026 10:24:07 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>一款令人期待的全新开源模型即将上线！！</title>
-<link>https://forum.trae.cn/t/topic/606147</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606147</guid>
-<pubDate>Fri, 27 Nov 2026 08:33:23 +0000</pubDate>
-<category>AI充电站</category>
-<description>Command Code是国外专门做开源模型的Agent服务官方，所以消息相对可靠</description>
-</item>
-<item>
-<title>拿你的原创Skill卖钱？阿里支付宝官方SkillPay实测感受</title>
-<link>https://forum.trae.cn/t/topic/605983</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605983</guid>
-<pubDate>Fri, 27 Nov 2026 03:05:39 +0000</pubDate>
-<category>技巧分享</category>
-<description>今天看到 数字生命卡兹克 博主的公众号文章，阿里支付宝官方做了一个Skill交易平台，在这上面可以直接售卖或购买原创Skill，基于此我个人亲自走了一遍全流程，只能说有优有劣。 
-首先说优点：官方保障，收支方便直接到款支付宝，上架轻松简单。 …</description>
-</item>
-<item>
-<title>似乎大家都忘了TRAE内置Figma这件事</title>
-<link>https://forum.trae.cn/t/topic/605949</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605949</guid>
-<pubDate>Fri, 27 Nov 2026 02:49:07 +0000</pubDate>
-<category>互动交流</category>
-<description>很早之前的事了，印象中是半年前内置的</description>
-</item>
-<item>
-<title>DeepSeek全端上线预收费功能</title>
-<link>https://forum.trae.cn/t/topic/605909</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605909</guid>
-<pubDate>Thu, 26 Nov 2026 16:28:38 +0000</pubDate>
-<category>互动交流</category>
-<description>大力支持赶走酒馆用户，将算力还给正常需求</description>
-</item>
-<item>
-<title>【第三期结营作业】欢迎体验我的小游戏：Voxelith丨一个高仿MC的web端小游戏</title>
-<link>https://forum.trae.cn/t/topic/605853</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/605853</guid>
-<pubDate>Thu, 26 Nov 2026 10:47:54 +0000</pubDate>
-<category>官方训练营</category>
-<description>一、小游戏基本介绍 
-小游戏名称：Voxelith 
-面向对象：MC老玩家或MC新玩家，以及从来没玩过MC的玩家~ 
-游戏介绍：游戏以MC的核心玩法为基础，搭建web端简易版本MC，随着版本迭代更新在逐步完善玩法与内容~ 
-核心玩法：以MC…</description>
 </item>
 </channel>
 </rss>
