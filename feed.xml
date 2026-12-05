@@ -5,7 +5,40 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 04 Dec 2026 18:51:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 02:21:24 +0000</lastBuildDate>
+<item>
+<title>官方透露MiniMax-M4.1已在路上，个人推测2027年新年前后</title>
+<link>https://forum.trae.cn/t/topic/609204</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609204</guid>
+<pubDate>Sat, 05 Dec 2026 02:17:28 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>MiniMax-M4 AA智能榜定榜分数47分，与Kimi-K3.1-Pro追平</title>
+<link>https://forum.trae.cn/t/topic/609202</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609202</guid>
+<pubDate>Sat, 05 Dec 2026 02:12:37 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>黄仁勋复任后赴国会作证，承认芯片转运中国</title>
+<link>https://forum.trae.cn/t/topic/609201</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609201</guid>
+<pubDate>Sat, 05 Dec 2026 02:09:51 +0000</pubDate>
+<category>互动交流</category>
+<description>英伟达CEO黄仁勋复任后首次赴美国国会作证，承认部分英伟达AI芯片被转运至中国，与其此前否认的立场相反。据众议院外交事务委员会民主党首席成员Gregory Meeks透露，这一承认是在一场超过11小时的闭门问询中宣誓作出的。 
+在12月3日…</description>
+</item>
+<item>
+<title>TRAE系列新增成员——扣子，并入TRAE轻量版</title>
+<link>https://forum.trae.cn/t/topic/609174</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/609174</guid>
+<pubDate>Sat, 05 Dec 2026 02:00:30 +0000</pubDate>
+<category>AI充电站</category>
+<description>公告： 扣子更名为 TRAE 轻量版及访问地址变更公告（团队版）</description>
+</item>
 <item>
 <title>这次不聊AI，聊聊现在我最怕的三件事</title>
 <link>https://forum.trae.cn/t/topic/609056</link>
@@ -434,39 +467,6 @@ M…</description>
 <guid isPermaLink="true">https://forum.trae.cn/t/topic/606716</guid>
 <pubDate>Mon, 30 Nov 2026 03:15:55 +0000</pubDate>
 <category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>OpenGame——一款Super Game Agent</title>
-<link>https://forum.trae.cn/t/topic/606698</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606698</guid>
-<pubDate>Mon, 30 Nov 2026 02:31:47 +0000</pubDate>
-<category>AI充电站</category>
-<description>Github： nexu-io/opengame: The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn …</description>
-</item>
-<item>
-<title>GLM-5.5 计划年末发布，猜测2.8T参数量，不采用GLM-5.4的Loop循环架构</title>
-<link>https://forum.trae.cn/t/topic/606696</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606696</guid>
-<pubDate>Mon, 30 Nov 2026 02:28:08 +0000</pubDate>
-<category>AI充电站</category>
-<description>据 Macrostream 转述的高盛研报，智谱管理层表示，下一代旗舰模型 GLM-5.5 计划于年末发布，参数规模将达到当前 GLM-5.4 的四倍，预训练已完成，后训练进入最后阶段。 
-GLM-5.5 将采用全新架构，GLM-5.4 使…</description>
-</item>
-<item>
-<title>终究还是跨出了那一步，如今售卖成品图已无前路，我还是要走上售卖工作流的道路了</title>
-<link>https://forum.trae.cn/t/topic/606566</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606566</guid>
-<pubDate>Sun, 29 Nov 2026 10:19:08 +0000</pubDate>
-<category>互动交流</category>
-<description>以前我和大部分aigc作者一样的思路，不到万不得已，不要去卖工作流，因为这是最后的底线，工作流公开了，就相当于壁垒只剩下提示词和经验思路了，但随着路越走越窄，以及自回归模型和扩散模型这两年以来的互相追逐，扩散模型已显疲态，技术与经验变现只剩…</description>
-</item>
-<item>
-<title>又有积分快到期了</title>
-<link>https://forum.trae.cn/t/topic/606517</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606517</guid>
-<pubDate>Sun, 29 Nov 2026 06:42:03 +0000</pubDate>
-<category>互动交流</category>
 <description></description>
 </item>
 </channel>
