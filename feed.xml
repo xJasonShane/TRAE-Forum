@@ -5,7 +5,23 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 08 Dec 2026 04:53:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:56:50 +0000</lastBuildDate>
+<item>
+<title>Anima + 光华lora + 柔光粒子 画风测试</title>
+<link>https://forum.trae.cn/t/topic/610367</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610367</guid>
+<pubDate>Tue, 08 Dec 2026 10:26:02 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>1M上下文也即将进入历史了</title>
+<link>https://forum.trae.cn/t/topic/610365</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610365</guid>
+<pubDate>Tue, 08 Dec 2026 10:22:33 +0000</pubDate>
+<category>互动交流</category>
+<description>渐渐地1M上下文会成为以前200K上下文一样的默认选项</description>
+</item>
 <item>
 <title>Command Code预告明日上线新开源模型系列</title>
 <link>https://forum.trae.cn/t/topic/610114</link>
@@ -446,22 +462,6 @@ M…</description>
 <category>AI充电站</category>
 <description>Step Plan 新订阅现已限量开放，订阅入口：阶跃星辰开放平台 
 详细文档：Step 5 - StepFun 开放平台文档中心</description>
-</item>
-<item>
-<title>Step-5基准测试评分(代理测试版，非官方版)</title>
-<link>https://forum.trae.cn/t/topic/606899</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606899</guid>
-<pubDate>Mon, 30 Nov 2026 12:35:33 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变</title>
-<link>https://forum.trae.cn/t/topic/606873</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606873</guid>
-<pubDate>Mon, 30 Nov 2026 11:12:39 +0000</pubDate>
-<category>AI充电站</category>
-<description>阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变。价目为输入（缓存命中）0.5 元/百万 Tokens、输入 10 元/百万 Tokens、输出 30 元/百万 Tokens。据介绍，Qwe…</description>
 </item>
 </channel>
 </rss>
