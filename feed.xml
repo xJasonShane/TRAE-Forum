@@ -5,7 +5,24 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 07 Dec 2026 14:55:24 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:53:26 +0000</lastBuildDate>
+<item>
+<title>Command Code预告明日上线新开源模型系列</title>
+<link>https://forum.trae.cn/t/topic/610114</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610114</guid>
+<pubDate>Tue, 08 Dec 2026 04:40:21 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>Vidu AI 团队发布并开源 Vidu S3 模型</title>
+<link>https://forum.trae.cn/t/topic/610108</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610108</guid>
+<pubDate>Tue, 08 Dec 2026 03:55:40 +0000</pubDate>
+<category>AI充电站</category>
+<description>Vidu AI 团队发布并开源 Vidu S3 模型，提供数字人实时互动和视频编辑能力。 
+该团队称，S3-Avatar 支持数字人实时聆听和回应，并保持角色形象一致、动作流畅。S3-Editing 可实时更换服装、角色和背景，或添加视觉效…</description>
+</item>
 <item>
 <title>梁圣还能冲出重围么，已经四点了，没消息了</title>
 <link>https://forum.trae.cn/t/topic/609892</link>
@@ -445,26 +462,6 @@ M…</description>
 <pubDate>Mon, 30 Nov 2026 11:12:39 +0000</pubDate>
 <category>AI充电站</category>
 <description>阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变。价目为输入（缓存命中）0.5 元/百万 Tokens、输入 10 元/百万 Tokens、输出 30 元/百万 Tokens。据介绍，Qwe…</description>
-</item>
-<item>
-<title>中国电信赠送11亿Xing-4.1-Preview模型token</title>
-<link>https://forum.trae.cn/t/topic/606869</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606869</guid>
-<pubDate>Mon, 30 Nov 2026 11:04:25 +0000</pubDate>
-<category>AI充电站</category>
-<description>领取网址： 天翼AI开放平台 
-  
-加上原有赠送1亿Token，共计11亿Token 
-  
-经过本地测试，该模型适合低强度项目，能力比 DeepSeek-V4-Flash-0731 稍强一点，不支持多模态，1M上下文，输出≤128K</description>
-</item>
-<item>
-<title>Step-5模型AA智能榜定榜分数公布，40分！从29分飞跃</title>
-<link>https://forum.trae.cn/t/topic/606835</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606835</guid>
-<pubDate>Mon, 30 Nov 2026 08:54:45 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
 </item>
 </channel>
 </rss>
