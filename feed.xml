@@ -5,7 +5,40 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Wed, 09 Dec 2026 03:33:22 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:45:22 +0000</lastBuildDate>
+<item>
+<title>Kimi-K3模型即将下线退出历史舞台</title>
+<link>https://forum.trae.cn/t/topic/610955</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610955</guid>
+<pubDate>Wed, 09 Dec 2026 10:06:47 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>Upstage 发布 Solar Mini 4.5 智能体模型，34B 总参数激活 3B</title>
+<link>https://forum.trae.cn/t/topic/610920</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610920</guid>
+<pubDate>Wed, 09 Dec 2026 08:45:34 +0000</pubDate>
+<category>AI充电站</category>
+<description>Upstage 发布紧凑型智能体模型 Solar Mini 4.5，可跨长文档工作并编写、修改、测试代码，已在 Upstage Console 和 OpenRouter开放 API，12 月 15 日（UTC）前两平台 90% 折扣。 
+  …</description>
+</item>
+<item>
+<title>Muse Ember 1.1性价比已超过DeepSeek</title>
+<link>https://forum.trae.cn/t/topic/610874</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610874</guid>
+<pubDate>Wed, 09 Dec 2026 07:01:10 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>【TRAE限时优惠】双十二会员低至7折~</title>
+<link>https://forum.trae.cn/t/topic/610831</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610831</guid>
+<pubDate>Wed, 09 Dec 2026 04:53:16 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>Google 发布 Nano Banana 3，主打分层精准编辑</title>
 <link>https://forum.trae.cn/t/topic/610726</link>
@@ -428,42 +461,6 @@ M…</description>
 <description>在线体验：https://bigmodel.cn/trialcenter/modeltrial/chat?modelCode=glm-5.4
 定价详情：智谱丨BigModel 平台
 接口文档：https://docs.bigmodel.c…</description>
-</item>
-<item>
-<title>腾讯在单方面的开源模型也确实是领先的主力军</title>
-<link>https://forum.trae.cn/t/topic/607405</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607405</guid>
-<pubDate>Wed, 02 Dec 2026 01:13:13 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>【讨论帖】你是什么时候真正接触AI的呢</title>
-<link>https://forum.trae.cn/t/topic/607193</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607193</guid>
-<pubDate>Tue, 01 Dec 2026 09:53:44 +0000</pubDate>
-<category>互动交流</category>
-<description>AI发展其实挺早的，但是正式进入我的视野还是在R1那次发布，我估计也是绝大多数人开始接触AI，在R1之前，虽然知道但是真正用过不超过10次对话，也没有说专门去了解AI，即使那时候ChatGPT都已经崭露头角，但是还是没有R1给我的冲击力更大 …</description>
-</item>
-<item>
-<title>给你们一个AI自举提示词，直到宇宙寂灭或余额清空</title>
-<link>https://forum.trae.cn/t/topic/607162</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607162</guid>
-<pubDate>Tue, 01 Dec 2026 08:52:53 +0000</pubDate>
-<category>互动交流</category>
-<description>对目标项目仓库执行以下完整的项目分析与迭代开发流程： 
-
-深度代码与架构分析：全面扫描项目仓库的所有源代码文件、目录结构、数据库设计、配置文件，梳理完整的技术栈、模块划分、核心业务逻辑、数据流转链路，明确各模块的依赖关系与调用关系
-风险与…</description>
-</item>
-<item>
-<title>Step-5正式版个人项目测评，含正负面评价</title>
-<link>https://forum.trae.cn/t/topic/607150</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607150</guid>
-<pubDate>Tue, 01 Dec 2026 08:18:32 +0000</pubDate>
-<category>AI充电站</category>
-<description>首先说一下测试环境，真实项目2个，从零到一项目1个，中断测试1个，bug深度测试1个 
-再说结论：整体来看，Step-5与自身比，正式版与预览版提升十分明显，个人主观感受更像Step-5与Step-5.5的感受；从前端审美看，在国模内属于中…</description>
 </item>
 </channel>
 </rss>
