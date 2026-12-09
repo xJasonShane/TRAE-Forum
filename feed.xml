@@ -5,7 +5,26 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 08 Dec 2026 17:56:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 03:33:22 +0000</lastBuildDate>
+<item>
+<title>Google 发布 Nano Banana 3，主打分层精准编辑</title>
+<link>https://forum.trae.cn/t/topic/610726</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610726</guid>
+<pubDate>Wed, 09 Dec 2026 02:16:49 +0000</pubDate>
+<category>AI充电站</category>
+<description>Google DeepMind发布图像模型 Nano Banana 3，称其为迄今最精准的图像模型，主打把平面图拆成背景、物体、文字等图层并补全遮挡内容，可通过点击、涂鸦或提示词隔离单个物体，支持透明背景、hex 精确取色、SVG 可编辑图…</description>
+</item>
+<item>
+<title>【用TRAE做兴趣卡】崇祯模拟器：陪末代皇帝走完最后十七年</title>
+<link>https://forum.trae.cn/t/topic/610721</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/610721</guid>
+<pubDate>Wed, 09 Dec 2026 02:08:59 +0000</pubDate>
+<category>案例与作品</category>
+<description>一、作品介绍
+作品名称：崇祯模拟器 
+面向谁：明史爱好者、历史策略与文字模拟玩家、喜欢「if 线」和结局收集的互动玩家。不需要懂明史也能玩，看得懂「钱不够、兵不听话、百姓要反」这三件事就够。 
+怎么玩：在卡面点「开局」，进入落地页后从崇祯元…</description>
+</item>
 <item>
 <title>Anima + 光华lora + 柔光粒子 画风测试</title>
 <link>https://forum.trae.cn/t/topic/610367</link>
@@ -445,23 +464,6 @@ M…</description>
 <category>AI充电站</category>
 <description>首先说一下测试环境，真实项目2个，从零到一项目1个，中断测试1个，bug深度测试1个 
 再说结论：整体来看，Step-5与自身比，正式版与预览版提升十分明显，个人主观感受更像Step-5与Step-5.5的感受；从前端审美看，在国模内属于中…</description>
-</item>
-<item>
-<title>【TRAE】Step-5正式版day0上线，积分倍率0.61x</title>
-<link>https://forum.trae.cn/t/topic/607027</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607027</guid>
-<pubDate>Tue, 01 Dec 2026 02:32:49 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Step-5正式版上线，价格保持不变，Plan限量扩容</title>
-<link>https://forum.trae.cn/t/topic/606985</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/606985</guid>
-<pubDate>Tue, 01 Dec 2026 02:12:22 +0000</pubDate>
-<category>AI充电站</category>
-<description>Step Plan 新订阅现已限量开放，订阅入口：阶跃星辰开放平台 
-详细文档：Step 5 - StepFun 开放平台文档中心</description>
 </item>
 </channel>
 </rss>
