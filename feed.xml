@@ -5,7 +5,32 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Wed, 09 Dec 2026 17:45:22 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:28:02 +0000</lastBuildDate>
+<item>
+<title>Qwen4-Air模型现身自家仓库PR，并暴露OPCBench测试分数</title>
+<link>https://forum.trae.cn/t/topic/611236</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611236</guid>
+<pubDate>Thu, 10 Dec 2026 06:07:43 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>新匿名模型现身Arena盲测竞技场</title>
+<link>https://forum.trae.cn/t/topic/611232</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611232</guid>
+<pubDate>Thu, 10 Dec 2026 05:58:31 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>七宗罪&amp;七美德抽卡失败作品合集</title>
+<link>https://forum.trae.cn/t/topic/611227</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611227</guid>
+<pubDate>Thu, 10 Dec 2026 05:22:15 +0000</pubDate>
+<category>互动交流</category>
+<description>新项目用到的美术素材，抽卡失败的产品，要么是手部错误，要么是风格不统一等问题 
+在此分享一下，无需问权可以直接取走</description>
+</item>
 <item>
 <title>Kimi-K3模型即将下线退出历史舞台</title>
 <link>https://forum.trae.cn/t/topic/610955</link>
@@ -435,32 +460,6 @@ M…</description>
 <pubDate>Wed, 02 Dec 2026 08:30:04 +0000</pubDate>
 <category>技巧分享</category>
 <description></description>
-</item>
-<item>
-<title>【国内先例】温碧霞数字形象正式入驻 RunningHub</title>
-<link>https://forum.trae.cn/t/topic/607570</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607570</guid>
-<pubDate>Wed, 02 Dec 2026 07:14:54 +0000</pubDate>
-<category>AI充电站</category>
-<description>演员温碧霞正式入驻 RunningHub，授权本人年轻时期的数字形象及声纹，由 RunningHub 合法合规地用于 AI 影视创作与互动内容开发。</description>
-</item>
-<item>
-<title>Amazon 发布首个开源权重模型 Ergo</title>
-<link>https://forum.trae.cn/t/topic/607501</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607501</guid>
-<pubDate>Wed, 02 Dec 2026 05:51:58 +0000</pubDate>
-<category>AI充电站</category>
-<description>Amazon 发布其首个自研开源权重模型 Ergo，开放权重已上架Hugging Face，可通过 SGLang 和 vLLM 下载后自行部署。该模型为 1.1 万亿总参数、每 token 激活 550 亿参数的 MoE 模型，面向软件开发…</description>
-</item>
-<item>
-<title>GLM-5.4 API上线智谱开放平台</title>
-<link>https://forum.trae.cn/t/topic/607487</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607487</guid>
-<pubDate>Wed, 02 Dec 2026 04:31:00 +0000</pubDate>
-<category>AI充电站</category>
-<description>在线体验：https://bigmodel.cn/trialcenter/modeltrial/chat?modelCode=glm-5.4
-定价详情：智谱丨BigModel 平台
-接口文档：https://docs.bigmodel.c…</description>
 </item>
 </channel>
 </rss>
