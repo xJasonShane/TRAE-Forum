@@ -5,7 +5,34 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 10 Dec 2026 07:28:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:19:24 +0000</lastBuildDate>
+<item>
+<title>包子姐还是很权威的</title>
+<link>https://forum.trae.cn/t/topic/611312</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611312</guid>
+<pubDate>Thu, 10 Dec 2026 10:58:27 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>Qwen-SVG正式发布</title>
+<link>https://forum.trae.cn/t/topic/611310</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611310</guid>
+<pubDate>Thu, 10 Dec 2026 10:41:15 +0000</pubDate>
+<category>AI充电站</category>
+<description>:loudspeaker:隆重推出 Qwen-SVG — 我们首次尝试将视觉、语言和音频生成统一起来，全部以纯代码实现。 
+多模态对齐很难：像素和波形始终是隐式的，难以解读。因此，Qwen-SVG 将它们写成代码 — 形状用 ，文本用 ，运…</description>
+</item>
+<item>
+<title>【TRAE × 抖音互动空间创作活动】测测你的七宗罪和美德</title>
+<link>https://forum.trae.cn/t/topic/611259</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611259</guid>
+<pubDate>Thu, 10 Dec 2026 07:32:55 +0000</pubDate>
+<category>案例与作品</category>
+<description>作品介绍
+作品名称：测测你的七宗罪和美德 
+这是一款人格趣味测试类抖音互动空间作品，围绕经典的七宗罪与七美德主题设计。用户可以分别抽取一张「罪影」卡牌与一张「德光」卡牌，将代表欲望的罪影特质、代表向善的德光特质组合呈现，直观看到属于自己身上…</description>
+</item>
 <item>
 <title>Qwen4-Air模型现身自家仓库PR，并暴露OPCBench测试分数</title>
 <link>https://forum.trae.cn/t/topic/611236</link>
@@ -418,48 +445,6 @@ M…</description>
 <pubDate>Thu, 03 Dec 2026 03:30:41 +0000</pubDate>
 <category>互动交流</category>
 <description>skill采用原帖： 【TRAE社区2026年度总结报告】我的社区26年</description>
-</item>
-<item>
-<title>Seed TTS 3.0登顶全球第一</title>
-<link>https://forum.trae.cn/t/topic/608071</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608071</guid>
-<pubDate>Thu, 03 Dec 2026 02:54:05 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>简单总结一下今日论坛换新的变化</title>
-<link>https://forum.trae.cn/t/topic/607657</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607657</guid>
-<pubDate>Wed, 02 Dec 2026 08:41:55 +0000</pubDate>
-<category>互动交流</category>
-<description>虽然不少人整理了，但是我感觉还不全，当然我这份也不会全，只把我认为重要的放上去 
-首先是新增首页 
-  
-五大板块独立展示 
- 
-独立贡献榜 
- 
-底栏 
- 
-便捷入口 
- 
-功能变更类： 
-
-
-新增筛选最新回复与最新发布 
-  
-
-
-置顶…</description>
-</item>
-<item>
-<title>有多少人忽略了【代码审查报告】插件的便捷性~</title>
-<link>https://forum.trae.cn/t/topic/607635</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/607635</guid>
-<pubDate>Wed, 02 Dec 2026 08:30:04 +0000</pubDate>
-<category>技巧分享</category>
-<description></description>
 </item>
 </channel>
 </rss>
