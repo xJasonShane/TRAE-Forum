@@ -5,7 +5,101 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 11 Dec 2026 17:53:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:17:15 +0000</lastBuildDate>
+<item>
+<title>小红书开源 RedRSI-RL：多 Agent 自进化优化后训练 Infra，吞吐最高提升 3.18×</title>
+<link>https://forum.trae.cn/t/topic/611985</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611985</guid>
+<pubDate>Sat, 12 Dec 2026 08:11:58 +0000</pubDate>
+<category>AI充电站</category>
+<description>小红书 RedRSI 团队联合上海交通大学、北京大学、电子科技大学开源 RedRSI-RL，一套面向后训练与 RL 基础设施的递归自我改进框架。它通过跨任务经验记忆、多Agent协作的自进化并行编排与引擎内热调优控制面，在 H800、H20…</description>
+</item>
+<item>
+<title>月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配</title>
+<link>https://forum.trae.cn/t/topic/611984</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611984</guid>
+<pubDate>Sat, 12 Dec 2026 08:11:02 +0000</pubDate>
+<category>AI充电站</category>
+<description>在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atl…</description>
+</item>
+<item>
+<title>【TRAE更新日志】v3.4.33-2026 年 12 月 11 日</title>
+<link>https://forum.trae.cn/t/topic/611963</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611963</guid>
+<pubDate>Sat, 12 Dec 2026 05:39:07 +0000</pubDate>
+<category>互动交流</category>
+<description>TRAE CN v3.4.33 版本正式发布。以下是变更细节： 
+体验优化
+
+优化内置技能启动加载，自动刷新缺失、损坏或过期的技能内容，并减少对客户端启动的阻塞。
+
+问题修复
+
+修复聊天面板关闭时自动横幅和从账号菜单打开的签到横幅无法展示的…</description>
+</item>
+<item>
+<title>【第四期结营作业】我做了一个测测你的七宗罪和美德互动空间</title>
+<link>https://forum.trae.cn/t/topic/611959</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611959</guid>
+<pubDate>Sat, 12 Dec 2026 05:05:13 +0000</pubDate>
+<category>官方训练营</category>
+<description>一、作品介绍 
+
+作品名称：测测你的七宗罪和美德
+作品介绍：这是一款人格趣味测试类抖音互动空间作品，围绕经典的七宗罪与七美德主题设计。用户可以分别抽取一张「罪影」卡牌与一张「德光」卡牌，将代表欲望的罪影特质、代表向善的德光特质组合呈现，直观…</description>
+</item>
+<item>
+<title>GPT-6.3 Astra 3小时绘制《清明上河图》世界示例——源自：数字生命卡兹克</title>
+<link>https://forum.trae.cn/t/topic/611938</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611938</guid>
+<pubDate>Sat, 12 Dec 2026 02:04:35 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>OpenAI 设立全资子公司奥链（上海）供应链管理有限公司</title>
+<link>https://forum.trae.cn/t/topic/611937</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611937</guid>
+<pubDate>Sat, 12 Dec 2026 02:02:27 +0000</pubDate>
+<category>AI充电站</category>
+<description>据《财经》报道，OpenAI 在中国设立了首家全资子公司奥链（上海）供应链管理有限公司，注册地位于上海自贸试验区。 
+企业登记信息显示，该公司认缴资本为 50 万元；企查查股权穿透数据显示，OAI International, Inc. 持…</description>
+</item>
+<item>
+<title>DeepSeek Harness 预发布版新增聊天模式</title>
+<link>https://forum.trae.cn/t/topic/611936</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611936</guid>
+<pubDate>Sat, 12 Dec 2026 02:01:42 +0000</pubDate>
+<category>AI充电站</category>
+<description>DeepSeek Harness 在 v0.3.0-alpha.1 预发布版中新增了聊天模式。用户可以新建会话，也可以导入 DeepSeek 官网的历史对话，接着之前的话题提问。聊天模式支持思考和联网搜索，用户能查看思考过程和搜索记录。 
+导…</description>
+</item>
+<item>
+<title>商汤科技发布并开源数字人模型 SenseNova-Realita</title>
+<link>https://forum.trae.cn/t/topic/611935</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611935</guid>
+<pubDate>Sat, 12 Dec 2026 02:01:09 +0000</pubDate>
+<category>AI充电站</category>
+<description>商汤科技发布并开源实时交互数字人模型 SenseNova-Realita，公开模型权重和代码，并提供 API。 
+该模型可根据单张参考图生成连续音视频，用户能通过语音或文本实时控制角色动作；在 24 fps 下，动作指令最快每 17 帧更新…</description>
+</item>
+<item>
+<title>ACE-Music-V1-Flash 发布，代码开源、权重开放下载</title>
+<link>https://forum.trae.cn/t/topic/611934</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611934</guid>
+<pubDate>Sat, 12 Dec 2026 02:00:26 +0000</pubDate>
+<category>AI充电站</category>
+<description>音乐生成模型 ACE-Music-V1-Flash 已发布，代码已开源，模型权重可从 Hugging Face 下载。用户只需描述想要的曲风，就能在自己的电脑上生成最长 10 分钟的歌曲，也可以填入自己写的歌词。 
+模型支持用 30 种语言演…</description>
+</item>
+<item>
+<title>GPT-6.3 Astra正式发布，基准测试与盲测榜均领跑全球</title>
+<link>https://forum.trae.cn/t/topic/611873</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611873</guid>
+<pubDate>Sat, 12 Dec 2026 01:33:39 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>【TRAE】功能更新：用量管理改版积分管理，按任务/会话汇总</title>
 <link>https://forum.trae.cn/t/topic/611630</link>
@@ -362,89 +456,6 @@ M…</description>
 <pubDate>Fri, 04 Dec 2026 02:38:20 +0000</pubDate>
 <category>AI充电站</category>
 <description></description>
-</item>
-<item>
-<title>Qwen4-35B-A3B正式开源！</title>
-<link>https://forum.trae.cn/t/topic/608838</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608838</guid>
-<pubDate>Fri, 04 Dec 2026 02:14:08 +0000</pubDate>
-<category>AI充电站</category>
-<description>Qwen4-35B-A3B采用Qwen4新一代架构，原生多模态，支持百万上下文。新模型性能增强，推理速度更快，每次推理仅激活3B，部分能力即可媲美千亿参数的Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的Inkling2…</description>
-</item>
-<item>
-<title>TRAE day0上线MiniMax-M4，0.37x超高性价比模型登场</title>
-<link>https://forum.trae.cn/t/topic/608726</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608726</guid>
-<pubDate>Thu, 03 Dec 2026 15:56:42 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax-M4基准测试已出</title>
-<link>https://forum.trae.cn/t/topic/608718</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608718</guid>
-<pubDate>Thu, 03 Dec 2026 15:26:45 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax-M4正式发布，3T旗舰模型登场</title>
-<link>https://forum.trae.cn/t/topic/608665</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608665</guid>
-<pubDate>Thu, 03 Dec 2026 12:32:15 +0000</pubDate>
-<category>互动交流</category>
-<description>MiniMax M4 是一款经大规模强化学习打造的 3T 级开源旗舰模型，总参数 3T，支持 1M 上下文，长程编码能力全面进阶，可以在大型代码库中连续数小时推进复杂工程。凭借编码能力，M4 能创作视频、3D 模型、游戏与网页，并深入网络安…</description>
-</item>
-<item>
-<title>难道只有我还在和时间赛跑？</title>
-<link>https://forum.trae.cn/t/topic/608648</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608648</guid>
-<pubDate>Thu, 03 Dec 2026 11:47:41 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax-M4内测真实感受，MM老师真的刮目相看！！！非夸张</title>
-<link>https://forum.trae.cn/t/topic/608534</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608534</guid>
-<pubDate>Thu, 03 Dec 2026 08:20:49 +0000</pubDate>
-<category>互动交流</category>
-<description>Kuka-T还没来得及测评，就被M4内测消息闪击了 
-简单说一下感受，速度尚可100tok/s左右，强度远超想象，智能程度也在前列，这次它真的站起来了，MM老师忍气吞声这么久，它的王朝来了。 
-由于赠送的内测额度并不是很多，导致我直接使用了…</description>
-</item>
-<item>
-<title>MiniMax官方开启新模型内测！网传M4模型视频展示极强，官方底气十足</title>
-<link>https://forum.trae.cn/t/topic/608317</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608317</guid>
-<pubDate>Thu, 03 Dec 2026 07:17:38 +0000</pubDate>
-<category>AI充电站</category>
-<description>已申请新模型内测，就看给不给资格了</description>
-</item>
-<item>
-<title>其实，我已经知道Kuka-T身份了</title>
-<link>https://forum.trae.cn/t/topic/608304</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608304</guid>
-<pubDate>Thu, 03 Dec 2026 07:06:02 +0000</pubDate>
-<category>互动交流</category>
-<description>我收回之前的猜测，因为我看了看大会的日期和匿名结束日期，这不是巧合，大会上公布新模型，然后这边匿名转实名，其实它的身份也不难猜，但因为匿名导致就算有证据也没办法公开说100%就是它而已。</description>
-</item>
-<item>
-<title>不对！MiniMax老师，难道说网传M4是真的？</title>
-<link>https://forum.trae.cn/t/topic/608295</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608295</guid>
-<pubDate>Thu, 03 Dec 2026 06:54:32 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>四川航空用豆包大模型重做95378热线，AI日均独立办结1500通来电</title>
-<link>https://forum.trae.cn/t/topic/608235</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608235</guid>
-<pubDate>Thu, 03 Dec 2026 05:22:27 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号： 四川航空用豆包大模型重做95378，智能客服日均办结1500通来电 
-四川航空与火山引擎用豆包实时语音模型重做的95378智能客服已正式运行，在日均1.2万通来电中约1500通由AI独立办结，处理率15%。系统可同时承接60路来电…</description>
 </item>
 </channel>
 </rss>
