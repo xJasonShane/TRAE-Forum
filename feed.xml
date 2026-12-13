@@ -5,7 +5,65 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sat, 12 Dec 2026 09:17:15 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:54:41 +0000</lastBuildDate>
+<item>
+<title>GPT-6.3 Astra真实世界Agent盲测榜数据已出</title>
+<link>https://forum.trae.cn/t/topic/612172</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612172</guid>
+<pubDate>Sun, 13 Dec 2026 01:31:19 +0000</pubDate>
+<category>AI充电站</category>
+<description>Agent Arena 综合指数第 2 名
+编程指数第 2 名
+工作指数第 2 名
+多模态指数第 2 名
+对话指数第 5 名</description>
+</item>
+<item>
+<title>Command Code再次爆料deepseek新模型信息，但多轮耍猴式爆料已失去信誉</title>
+<link>https://forum.trae.cn/t/topic/612171</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612171</guid>
+<pubDate>Sun, 13 Dec 2026 01:30:20 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>Unsloth AI再度突破，8GB 显存训练Qwen4模型</title>
+<link>https://forum.trae.cn/t/topic/612076</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612076</guid>
+<pubDate>Sat, 12 Dec 2026 13:00:06 +0000</pubDate>
+<category>AI充电站</category>
+<description>Github： unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1…</description>
+</item>
+<item>
+<title>GPT 6.3 Astra流浪地球建模测试</title>
+<link>https://forum.trae.cn/t/topic/612074</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612074</guid>
+<pubDate>Sat, 12 Dec 2026 12:54:13 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>【转】GPT 6.3 Astra使用Unreal × fal × Blender 12小时建模示例</title>
+<link>https://forum.trae.cn/t/topic/612073</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612073</guid>
+<pubDate>Sat, 12 Dec 2026 12:48:32 +0000</pubDate>
+<category>AI充电站</category>
+<description>画质经过压缩</description>
+</item>
+<item>
+<title>任务结束后自动继续进行，且记为新任务重计积分</title>
+<link>https://forum.trae.cn/t/topic/611999</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/611999</guid>
+<pubDate>Sat, 12 Dec 2026 10:32:38 +0000</pubDate>
+<category>问题求助</category>
+<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
+
+TRAE CN 
+版本: 3.4.33 
+VSCode 版本: 1.107.1 
+提交: 2d68ff1ff5df59da6527f31cf7b2248eb4558cb7 
+日期: 20…</description>
+</item>
 <item>
 <title>小红书开源 RedRSI-RL：多 Agent 自进化优化后训练 Infra，吞吐最高提升 3.18×</title>
 <link>https://forum.trae.cn/t/topic/611985</link>
@@ -398,64 +456,6 @@
 
 
 但 M4 的重点不只是…</description>
-</item>
-<item>
-<title>Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行</title>
-<link>https://forum.trae.cn/t/topic/608920</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608920</guid>
-<pubDate>Fri, 04 Dec 2026 06:07:14 +0000</pubDate>
-<category>AI充电站</category>
-<description>Qwen4 35B-A3B 现在可以在本地运行了！:sparkles: 
-通过 Unsloth Dynamic GGUF，在 18GB 内存上运行。 
-Qwen4-35B 是目前同尺寸中最强的模型。我们还上传了 MLX 量化版本。通过…</description>
-</item>
-<item>
-<title>腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver</title>
-<link>https://forum.trae.cn/t/topic/608918</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608918</guid>
-<pubDate>Fri, 04 Dec 2026 06:06:09 +0000</pubDate>
-<category>AI充电站</category>
-<description>公众号： Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手</description>
-</item>
-<item>
-<title>我的站点更改三级域名时，开启大写模式会出现双重字母</title>
-<link>https://forum.trae.cn/t/topic/608916</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608916</guid>
-<pubDate>Fri, 04 Dec 2026 05:55:14 +0000</pubDate>
-<category>问题求助</category>
-<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
-
-TRAE CN 
-版本: 3.4.28 
-VSCode 版本: 1.107.1 
-提交: 777b105d1500f5cc141703b7558c530188658a27 
-日期: 20…</description>
-</item>
-<item>
-<title>【转】TRAE x MiniMax-M4创作挑战｜独家限免中！</title>
-<link>https://forum.trae.cn/t/topic/608872</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608872</guid>
-<pubDate>Fri, 04 Dec 2026 04:10:29 +0000</pubDate>
-<category>互动交流</category>
-<description>小红书原链接：25 【TRAE x MiniMax-M4创作挑战｜独家限免中！ - TRAE | 小红书 - 你的生活兴趣社区】 :laughing: LwzvNmPhZzB1B8X :laughing: 小红书 - 你的生活兴趣社区 
-M…</description>
-</item>
-<item>
-<title>内置M4疑似扩容，排队速度大幅度增加</title>
-<link>https://forum.trae.cn/t/topic/608865</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608865</guid>
-<pubDate>Fri, 04 Dec 2026 03:38:04 +0000</pubDate>
-<category>互动交流</category>
-<description>今天8点至11点均速为1分钟~2分钟1人 
-目前速度极快，平均3秒40人左右</description>
-</item>
-<item>
-<title>M4在Agent能力盲测榜登顶开源第一</title>
-<link>https://forum.trae.cn/t/topic/608845</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/608845</guid>
-<pubDate>Fri, 04 Dec 2026 02:38:20 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
 </item>
 </channel>
 </rss>
