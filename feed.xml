@@ -5,7 +5,123 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 14 Dec 2026 06:14:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 04:45:27 +0000</lastBuildDate>
+<item>
+<title>Arena 将 Arena Safety Leaderboard 扩展至专有模型</title>
+<link>https://forum.trae.cn/t/topic/613166</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613166</guid>
+<pubDate>Tue, 15 Dec 2026 04:01:00 +0000</pubDate>
+<category>AI充电站</category>
+<description>Arena 将 Arena Safety Leaderboard 扩展至专有模型，榜单覆盖 15 家实验室的 39 个模型，包括 17 个专有模型和 22 个开放权重模型。Arena 称，评测从 18 万次 Agent Arena 真实会话…</description>
+</item>
+<item>
+<title>字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理</title>
+<link>https://forum.trae.cn/t/topic/613165</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613165</guid>
+<pubDate>Tue, 15 Dec 2026 03:59:51 +0000</pubDate>
+<category>AI充电站</category>
+<description>字节跳动发布 3D 生成模型 Seed3D 3.0，提供五档几何精度，最高支持 4K 几何分辨率，纹理分辨率可选 4K 或 8K。 
+该模型支持输入 1 至 6 张多视角参考图，生成物体的几何结构和纹理，以还原不同角度的细节。Seed3D …</description>
+</item>
+<item>
+<title>腾讯混元发布语音识别模型 Hy ASR 3.0</title>
+<link>https://forum.trae.cn/t/topic/613164</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613164</guid>
+<pubDate>Tue, 15 Dec 2026 03:59:35 +0000</pubDate>
+<category>AI充电站</category>
+<description>腾讯混元发布语音识别模型 Hy ASR 3.0，可识别普通话、英语和多种汉语方言，结合上下文区分同音词，并覆盖长录音、嘈杂环境等场景。 
+该模型支持 9 大汉语方言大区，含 8 个官话次片区。腾讯称，在公开数据集及内部业务评测中，模型的普通…</description>
+</item>
+<item>
+<title>商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作</title>
+<link>https://forum.trae.cn/t/topic/613163</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613163</guid>
+<pubDate>Tue, 15 Dec 2026 03:58:44 +0000</pubDate>
+<category>AI充电站</category>
+<description>商汤发布多模态模型 SenseNova 6.9 Flash，支持构建 3D 场景和通过代码生成视频。 
+借助 Three.js 与商汤 Seko内测版 3D 导演台，该模型可将剧本动作转为三维预演，供创作者调整人物走位与镜头。 
+商汤称，该…</description>
+</item>
+<item>
+<title>DeepSeek-V4.1-Flash-1214盲测榜分数已出</title>
+<link>https://forum.trae.cn/t/topic/613129</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613129</guid>
+<pubDate>Tue, 15 Dec 2026 03:02:10 +0000</pubDate>
+<category>AI充电站</category>
+<description>WebDev总榜 
+  
+WebDev开源榜</description>
+</item>
+<item>
+<title>Unsloth AI已完成DeepSeek V4.1-Flash-1214量化工作，64G内存实验成功</title>
+<link>https://forum.trae.cn/t/topic/613128</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613128</guid>
+<pubDate>Tue, 15 Dec 2026 03:00:15 +0000</pubDate>
+<category>AI充电站</category>
+<description>指南：https://unsloth.ai/docs/models/deepseek-v4.1-flash 
+GGUF：https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-G…</description>
+</item>
+<item>
+<title>fal 上线 PixVerse V7 视频生成模型</title>
+<link>https://forum.trae.cn/t/topic/613127</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613127</guid>
+<pubDate>Tue, 15 Dec 2026 02:58:36 +0000</pubDate>
+<category>AI充电站</category>
+<description>单次可生成最长 60 秒的连续视频，最高 2K，并带原生音频。 可从文本提示词、单张图片，或最多 30 张参考图配合视频和音频开始生成。</description>
+</item>
+<item>
+<title>ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验</title>
+<link>https://forum.trae.cn/t/topic/613125</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613125</guid>
+<pubDate>Tue, 15 Dec 2026 02:57:20 +0000</pubDate>
+<category>AI充电站</category>
+<description>OpenAI已将此前独立的 Work智能体功能整合进常规 ChatGPT 界面，取消 Chat 与 Work 标签页，系统会按请求自动提升推理级别。更新正面向 Plus、Pro 和 Business 套餐全球推出，企业版预计未来几周获得。P…</description>
+</item>
+<item>
+<title>可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频</title>
+<link>https://forum.trae.cn/t/topic/613124</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613124</guid>
+<pubDate>Tue, 15 Dec 2026 02:56:12 +0000</pubDate>
+<category>AI充电站</category>
+<description>可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本…</description>
+</item>
+<item>
+<title>Agent Team能力测评丨对于优点，我更想聊聊缺点。</title>
+<link>https://forum.trae.cn/t/topic/613120</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613120</guid>
+<pubDate>Tue, 15 Dec 2026 02:52:30 +0000</pubDate>
+<category>技巧分享</category>
+<description>注：本文主要关注缺点和负面功能，优点方面其他用户基本都会介绍。 
+
+
+右侧工牌除了UI设计外，无其他功能价值，却占用1//3的空间成本，像是不知道塞啥，强行放了一个工牌进去。对于IM链接这个功能和工牌的UI逻辑不统一，用户寻找成本高。 
+  …</description>
+</item>
+<item>
+<title>DeepSeek-V4.1-Flash-1214已发布！</title>
+<link>https://forum.trae.cn/t/topic/612854</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612854</guid>
+<pubDate>Mon, 14 Dec 2026 11:59:36 +0000</pubDate>
+<category>AI充电站</category>
+<description>DeepSeek-V4.1-Flash-1214 更新
+DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模…</description>
+</item>
+<item>
+<title>豆包Seed-2.2-Preview已现身豆包工作</title>
+<link>https://forum.trae.cn/t/topic/612750</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612750</guid>
+<pubDate>Mon, 14 Dec 2026 07:30:19 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>记录我第一个Rust出的MVP软件，Electron我们分手了~</title>
+<link>https://forum.trae.cn/t/topic/612729</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/612729</guid>
+<pubDate>Mon, 14 Dec 2026 06:47:10 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>今年冬天终于不是我一个人了</title>
 <link>https://forum.trae.cn/t/topic/612712</link>
@@ -335,112 +451,6 @@ VSCode 版本: 1.107.1
 作品名称：崇祯模拟器 
 面向谁：明史爱好者、历史策略与文字模拟玩家、喜欢「if 线」和结局收集的互动玩家。不需要懂明史也能玩，看得懂「钱不够、兵不听话、百姓要反」这三件事就够。 
 怎么玩：在卡面点「开局」，进入落地页后从崇祯元…</description>
-</item>
-<item>
-<title>Anima + 光华lora + 柔光粒子 画风测试</title>
-<link>https://forum.trae.cn/t/topic/610367</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/610367</guid>
-<pubDate>Tue, 08 Dec 2026 10:26:02 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>1M上下文也即将进入历史了</title>
-<link>https://forum.trae.cn/t/topic/610365</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/610365</guid>
-<pubDate>Tue, 08 Dec 2026 10:22:33 +0000</pubDate>
-<category>互动交流</category>
-<description>渐渐地1M上下文会成为以前200K上下文一样的默认选项</description>
-</item>
-<item>
-<title>Command Code预告明日上线新开源模型系列</title>
-<link>https://forum.trae.cn/t/topic/610114</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/610114</guid>
-<pubDate>Tue, 08 Dec 2026 04:40:21 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>Vidu AI 团队发布并开源 Vidu S3 模型</title>
-<link>https://forum.trae.cn/t/topic/610108</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/610108</guid>
-<pubDate>Tue, 08 Dec 2026 03:55:40 +0000</pubDate>
-<category>AI充电站</category>
-<description>Vidu AI 团队发布并开源 Vidu S3 模型，提供数字人实时互动和视频编辑能力。 
-该团队称，S3-Avatar 支持数字人实时聆听和回应，并保持角色形象一致、动作流畅。S3-Editing 可实时更换服装、角色和背景，或添加视觉效…</description>
-</item>
-<item>
-<title>梁圣还能冲出重围么，已经四点了，没消息了</title>
-<link>https://forum.trae.cn/t/topic/609892</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609892</guid>
-<pubDate>Mon, 07 Dec 2026 07:52:44 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax-M4 + Blender + MMD的K帧渲染压力测试</title>
-<link>https://forum.trae.cn/t/topic/609835</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609835</guid>
-<pubDate>Mon, 07 Dec 2026 05:44:26 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>时间久了以后差点忘了博客怎么更新... ...</title>
-<link>https://forum.trae.cn/t/topic/609830</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609830</guid>
-<pubDate>Mon, 07 Dec 2026 05:33:20 +0000</pubDate>
-<category>互动交流</category>
-<description>今天突然想起来之后更新了一个文章，再推送后边缘函数部署一直报错，给我整蒙了，查了一下原来好久没用的博客前段时间手贱提升了nodejs版本要求…</description>
-</item>
-<item>
-<title>说句公道话，自从kuka限免，我到现在没有成功和它说上一句话</title>
-<link>https://forum.trae.cn/t/topic/609619</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609619</guid>
-<pubDate>Sun, 06 Dec 2026 13:32:43 +0000</pubDate>
-<category>互动交流</category>
-<description>我并不是要用它蹭积分，我只有一个目的，就是测评，MiniMax-M4的测评全搞完了，一共花了23600多积分，我也不在乎积分，但是kuka测评不是断联就是一天排不上，真心请求出一个kuka积分通道，我真的只是想测评一下而已。。。</description>
-</item>
-<item>
-<title>Tim闪现包子姐</title>
-<link>https://forum.trae.cn/t/topic/609538</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609538</guid>
-<pubDate>Sun, 06 Dec 2026 07:22:21 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>今天正式回归老本行，AIGC这条路挤满了人</title>
-<link>https://forum.trae.cn/t/topic/609506</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609506</guid>
-<pubDate>Sun, 06 Dec 2026 04:00:49 +0000</pubDate>
-<category>互动交流</category>
-<description>从今天开始，正式将精力重心回到ComfyUI工作流设计上去了，吃不到大米饭了，回到熟悉领域先把米饭吃上</description>
-</item>
-<item>
-<title>官方透露MiniMax-M4.1已在路上，个人推测2027年新年前后</title>
-<link>https://forum.trae.cn/t/topic/609204</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609204</guid>
-<pubDate>Sat, 05 Dec 2026 02:17:28 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax-M4 AA智能榜定榜分数47分，与Kimi-K3.1-Pro追平</title>
-<link>https://forum.trae.cn/t/topic/609202</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609202</guid>
-<pubDate>Sat, 05 Dec 2026 02:12:37 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>黄仁勋复任后赴国会作证，承认芯片转运中国</title>
-<link>https://forum.trae.cn/t/topic/609201</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/609201</guid>
-<pubDate>Sat, 05 Dec 2026 02:09:51 +0000</pubDate>
-<category>互动交流</category>
-<description>英伟达CEO黄仁勋复任后首次赴美国国会作证，承认部分英伟达AI芯片被转运至中国，与其此前否认的立场相反。据众议院外交事务委员会民主党首席成员Gregory Meeks透露，这一承认是在一场超过11小时的闭门问询中宣誓作出的。 
-在12月3日…</description>
 </item>
 </channel>
 </rss>
