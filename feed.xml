@@ -5,7 +5,77 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Wed, 16 Dec 2026 02:05:51 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 15:13:10 +0000</lastBuildDate>
+<item>
+<title>抖音兴趣卡已支持挂载在个人主页</title>
+<link>https://forum.trae.cn/t/topic/613886</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613886</guid>
+<pubDate>Wed, 16 Dec 2026 09:22:09 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>TRAE 匿名模型 Kuka-T 身份揭晓！Coze-2.2-Turbo</title>
+<link>https://forum.trae.cn/t/topic/613801</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613801</guid>
+<pubDate>Wed, 16 Dec 2026 07:12:37 +0000</pubDate>
+<category>AI充电站</category>
+<description>Kuka-T 是火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。 
+Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大方向进行专项优化，全面提升数据分析、代码开发及 Agent 任…</description>
+</item>
+<item>
+<title>字节跳动发布豆包世界模型 Seed-World 1.0 Preview</title>
+<link>https://forum.trae.cn/t/topic/613779</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613779</guid>
+<pubDate>Wed, 16 Dec 2026 06:49:47 +0000</pubDate>
+<category>AI充电站</category>
+<description>字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时…</description>
+</item>
+<item>
+<title>字节跳动发布 Seedance 2.6 视频生成模型</title>
+<link>https://forum.trae.cn/t/topic/613748</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613748</guid>
+<pubDate>Wed, 16 Dec 2026 06:20:45 +0000</pubDate>
+<category>AI充电站</category>
+<description>字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考…</description>
+</item>
+<item>
+<title>Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作</title>
+<link>https://forum.trae.cn/t/topic/613740</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613740</guid>
+<pubDate>Wed, 16 Dec 2026 05:52:20 +0000</pubDate>
+<category>AI充电站</category>
+<description>Google DeepMind发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz …</description>
+</item>
+<item>
+<title>Google DeepMind 发布 Gemini Decision 2 决策模型</title>
+<link>https://forum.trae.cn/t/topic/613738</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613738</guid>
+<pubDate>Wed, 16 Dec 2026 05:51:31 +0000</pubDate>
+<category>AI充电站</category>
+<description>以下五个领域的实际提升最为显著： 
+
+长上下文文档与转录文本评估：更强的推理能力让你可以在单次请求中对最长 256K token 的合同、PDF 和多轮智能体历史记录运行数十项合规与评分标准检查。
+图像与视频判断：更强的视觉定位和…</description>
+</item>
+<item>
+<title>面具已摘，你猜到了么？Kuka揭晓Coze-2.2-Turbo！</title>
+<link>https://forum.trae.cn/t/topic/613706</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613706</guid>
+<pubDate>Wed, 16 Dec 2026 04:28:28 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>DeepSeek V4.1 Flash 1214各排行榜数据更新</title>
+<link>https://forum.trae.cn/t/topic/613657</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/613657</guid>
+<pubDate>Wed, 16 Dec 2026 02:49:31 +0000</pubDate>
+<category>AI充电站</category>
+<description>AA榜 
+  
+帕累托前沿</description>
+</item>
 <item>
 <title>大肥鱼自己画不好自己</title>
 <link>https://forum.trae.cn/t/topic/613394</link>
@@ -379,74 +449,6 @@ VSCode 版本: 1.107.1
 <guid isPermaLink="true">https://forum.trae.cn/t/topic/611511</guid>
 <pubDate>Fri, 11 Dec 2026 03:34:38 +0000</pubDate>
 <category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Qwen系列最新消息：电光一现，其名为__</title>
-<link>https://forum.trae.cn/t/topic/611491</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611491</guid>
-<pubDate>Fri, 11 Dec 2026 02:49:46 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>包子姐还是很权威的</title>
-<link>https://forum.trae.cn/t/topic/611312</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611312</guid>
-<pubDate>Thu, 10 Dec 2026 10:58:27 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Qwen-SVG正式发布</title>
-<link>https://forum.trae.cn/t/topic/611310</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611310</guid>
-<pubDate>Thu, 10 Dec 2026 10:41:15 +0000</pubDate>
-<category>AI充电站</category>
-<description>:loudspeaker:隆重推出 Qwen-SVG — 我们首次尝试将视觉、语言和音频生成统一起来，全部以纯代码实现。 
-多模态对齐很难：像素和波形始终是隐式的，难以解读。因此，Qwen-SVG 将它们写成代码 — 形状用 ，文本用 ，运…</description>
-</item>
-<item>
-<title>【TRAE × 抖音互动空间创作活动】测测你的七宗罪和美德</title>
-<link>https://forum.trae.cn/t/topic/611259</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611259</guid>
-<pubDate>Thu, 10 Dec 2026 07:32:55 +0000</pubDate>
-<category>案例与作品</category>
-<description>作品介绍
-作品名称：测测你的七宗罪和美德 
-这是一款人格趣味测试类抖音互动空间作品，围绕经典的七宗罪与七美德主题设计。用户可以分别抽取一张「罪影」卡牌与一张「德光」卡牌，将代表欲望的罪影特质、代表向善的德光特质组合呈现，直观看到属于自己身上…</description>
-</item>
-<item>
-<title>Qwen4-Air模型现身自家仓库PR，并暴露OPCBench测试分数</title>
-<link>https://forum.trae.cn/t/topic/611236</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611236</guid>
-<pubDate>Thu, 10 Dec 2026 06:07:43 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>新匿名模型现身Arena盲测竞技场</title>
-<link>https://forum.trae.cn/t/topic/611232</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611232</guid>
-<pubDate>Thu, 10 Dec 2026 05:58:31 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>七宗罪&amp;七美德抽卡失败作品合集</title>
-<link>https://forum.trae.cn/t/topic/611227</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611227</guid>
-<pubDate>Thu, 10 Dec 2026 05:22:15 +0000</pubDate>
-<category>互动交流</category>
-<description>新项目用到的美术素材，抽卡失败的产品，要么是手部错误，要么是风格不统一等问题 
-在此分享一下，无需问权可以直接取走</description>
-</item>
-<item>
-<title>Kimi-K3模型即将下线退出历史舞台</title>
-<link>https://forum.trae.cn/t/topic/610955</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/610955</guid>
-<pubDate>Wed, 09 Dec 2026 10:06:47 +0000</pubDate>
-<category>AI充电站</category>
 <description></description>
 </item>
 </channel>
