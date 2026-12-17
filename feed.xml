@@ -5,7 +5,66 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 17 Dec 2026 05:18:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:42:13 +0000</lastBuildDate>
+<item>
+<title>火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文</title>
+<link>https://forum.trae.cn/t/topic/614401</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614401</guid>
+<pubDate>Thu, 17 Dec 2026 11:50:23 +0000</pubDate>
+<category>AI充电站</category>
+<description>火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，…</description>
+</item>
+<item>
+<title>关于我从 Electron 重构为 Tauri 2的审计报告看不完这件事</title>
+<link>https://forum.trae.cn/t/topic/614395</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614395</guid>
+<pubDate>Thu, 17 Dec 2026 11:35:10 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>2026AI太阳系全景图</title>
+<link>https://forum.trae.cn/t/topic/614393</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614393</guid>
+<pubDate>Thu, 17 Dec 2026 11:29:20 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>Seedream5.5 &amp; Hy-image-3.5正式版，满血版提示词测试</title>
+<link>https://forum.trae.cn/t/topic/614330</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614330</guid>
+<pubDate>Thu, 17 Dec 2026 08:40:46 +0000</pubDate>
+<category>互动交流</category>
+<description>注：双图中左侧为Seedream5.5，右侧为Hy-image-3.5正式版；或无水印为Seedream5.5，有水印为Hy-image-3.5正式版(hy没有会员体系) 
+
+日系艺术摄影，极端特写镜头，捕捉一位长相秀丽的亚洲女性脸部局部特…</description>
+</item>
+<item>
+<title>Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1</title>
+<link>https://forum.trae.cn/t/topic/614318</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614318</guid>
+<pubDate>Thu, 17 Dec 2026 08:18:28 +0000</pubDate>
+<category>AI充电站</category>
+<description>Gemini Live 1：我们新一代生产级实时对话模型，可在全球范围内为语音智能体提供支持，覆盖 70 多种语言和 2000 多种音色；升级后具备更强的多语言任务完成能力，在思考并执行多步工具调用时旁白也更流畅。
+Gemini L…</description>
+</item>
+<item>
+<title>腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型</title>
+<link>https://forum.trae.cn/t/topic/614304</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614304</guid>
+<pubDate>Thu, 17 Dec 2026 08:06:17 +0000</pubDate>
+<category>AI充电站</category>
+<description>腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元…</description>
+</item>
+<item>
+<title>TRAE CLI已开放和支持个人用户</title>
+<link>https://forum.trae.cn/t/topic/614295</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614295</guid>
+<pubDate>Thu, 17 Dec 2026 07:50:30 +0000</pubDate>
+<category>AI充电站</category>
+<description>立即下载 | TRAE - The Real AI Engineer</description>
+</item>
 <item>
 <title>总算支持自定义模型自动检索模型ID功能了，半年前的需求落地了</title>
 <link>https://forum.trae.cn/t/topic/614207</link>
@@ -388,69 +447,6 @@ VSCode 版本: 1.107.1
 问题修复
 
 修复聊天面板关闭时自动横幅和从账号菜单打开的签到横幅无法展示的…</description>
-</item>
-<item>
-<title>【第四期结营作业】我做了一个测测你的七宗罪和美德互动空间</title>
-<link>https://forum.trae.cn/t/topic/611959</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611959</guid>
-<pubDate>Sat, 12 Dec 2026 05:05:13 +0000</pubDate>
-<category>官方训练营</category>
-<description>一、作品介绍 
-
-作品名称：测测你的七宗罪和美德
-作品介绍：这是一款人格趣味测试类抖音互动空间作品，围绕经典的七宗罪与七美德主题设计。用户可以分别抽取一张「罪影」卡牌与一张「德光」卡牌，将代表欲望的罪影特质、代表向善的德光特质组合呈现，直观…</description>
-</item>
-<item>
-<title>GPT-6.3 Astra 3小时绘制《清明上河图》世界示例——源自：数字生命卡兹克</title>
-<link>https://forum.trae.cn/t/topic/611938</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611938</guid>
-<pubDate>Sat, 12 Dec 2026 02:04:35 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>OpenAI 设立全资子公司奥链（上海）供应链管理有限公司</title>
-<link>https://forum.trae.cn/t/topic/611937</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611937</guid>
-<pubDate>Sat, 12 Dec 2026 02:02:27 +0000</pubDate>
-<category>AI充电站</category>
-<description>据《财经》报道，OpenAI 在中国设立了首家全资子公司奥链（上海）供应链管理有限公司，注册地位于上海自贸试验区。 
-企业登记信息显示，该公司认缴资本为 50 万元；企查查股权穿透数据显示，OAI International, Inc. 持…</description>
-</item>
-<item>
-<title>DeepSeek Harness 预发布版新增聊天模式</title>
-<link>https://forum.trae.cn/t/topic/611936</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611936</guid>
-<pubDate>Sat, 12 Dec 2026 02:01:42 +0000</pubDate>
-<category>AI充电站</category>
-<description>DeepSeek Harness 在 v0.3.0-alpha.1 预发布版中新增了聊天模式。用户可以新建会话，也可以导入 DeepSeek 官网的历史对话，接着之前的话题提问。聊天模式支持思考和联网搜索，用户能查看思考过程和搜索记录。 
-导…</description>
-</item>
-<item>
-<title>商汤科技发布并开源数字人模型 SenseNova-Realita</title>
-<link>https://forum.trae.cn/t/topic/611935</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611935</guid>
-<pubDate>Sat, 12 Dec 2026 02:01:09 +0000</pubDate>
-<category>AI充电站</category>
-<description>商汤科技发布并开源实时交互数字人模型 SenseNova-Realita，公开模型权重和代码，并提供 API。 
-该模型可根据单张参考图生成连续音视频，用户能通过语音或文本实时控制角色动作；在 24 fps 下，动作指令最快每 17 帧更新…</description>
-</item>
-<item>
-<title>ACE-Music-V1-Flash 发布，代码开源、权重开放下载</title>
-<link>https://forum.trae.cn/t/topic/611934</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611934</guid>
-<pubDate>Sat, 12 Dec 2026 02:00:26 +0000</pubDate>
-<category>AI充电站</category>
-<description>音乐生成模型 ACE-Music-V1-Flash 已发布，代码已开源，模型权重可从 Hugging Face 下载。用户只需描述想要的曲风，就能在自己的电脑上生成最长 10 分钟的歌曲，也可以填入自己写的歌词。 
-模型支持用 30 种语言演…</description>
-</item>
-<item>
-<title>GPT-6.3 Astra正式发布，基准测试与盲测榜均领跑全球</title>
-<link>https://forum.trae.cn/t/topic/611873</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611873</guid>
-<pubDate>Sat, 12 Dec 2026 01:33:39 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
 </item>
 </channel>
 </rss>
