@@ -5,7 +5,39 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 18 Dec 2026 04:45:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:18:53 +0000</lastBuildDate>
+<item>
+<title>经过12小时，我终于将我的项目由Electron迁移到Tauri+Rust</title>
+<link>https://forum.trae.cn/t/topic/614868</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614868</guid>
+<pubDate>Fri, 18 Dec 2026 10:33:45 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>【简易科普】到底什么是code to video，它和视频模型生成有什么区别？</title>
+<link>https://forum.trae.cn/t/topic/614747</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614747</guid>
+<pubDate>Fri, 18 Dec 2026 07:48:50 +0000</pubDate>
+<category>AI充电站</category>
+<description>注：本文旨在用简单和易懂的内容解释，并不代表包含的技术框架和逻辑100%与本文一致，所以面向该领域初学者了解接触可以，并不适合深入该领域的高阶成员，评论指出更精细的内容或纠错十分欢迎，但不欢迎恶意评论。 
+
+叠甲完成，那么简单来说一下co…</description>
+</item>
+<item>
+<title>创建分支页面右键菜单显示层级不对</title>
+<link>https://forum.trae.cn/t/topic/614699</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614699</guid>
+<pubDate>Fri, 18 Dec 2026 05:49:11 +0000</pubDate>
+<category>问题求助</category>
+<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
+
+TRAE CN 
+版本: 3.4.38 
+VSCode 版本: 1.107.1 
+提交: dacbda3984391a9ddb675b4dd85ca03ac7b94d00 
+日期: 20…</description>
+</item>
 <item>
 <title>Arena工具使用指数榜单更新</title>
 <link>https://forum.trae.cn/t/topic/614655</link>
@@ -410,36 +442,6 @@ DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代�
 <pubDate>Sat, 12 Dec 2026 12:54:13 +0000</pubDate>
 <category>AI充电站</category>
 <description></description>
-</item>
-<item>
-<title>【转】GPT 6.3 Astra使用Unreal × fal × Blender 12小时建模示例</title>
-<link>https://forum.trae.cn/t/topic/612073</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612073</guid>
-<pubDate>Sat, 12 Dec 2026 12:48:32 +0000</pubDate>
-<category>AI充电站</category>
-<description>画质经过压缩</description>
-</item>
-<item>
-<title>任务结束后自动继续进行，且记为新任务重计积分</title>
-<link>https://forum.trae.cn/t/topic/611999</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611999</guid>
-<pubDate>Sat, 12 Dec 2026 10:32:38 +0000</pubDate>
-<category>问题求助</category>
-<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
-
-TRAE CN 
-版本: 3.4.33 
-VSCode 版本: 1.107.1 
-提交: 2d68ff1ff5df59da6527f31cf7b2248eb4558cb7 
-日期: 20…</description>
-</item>
-<item>
-<title>小红书开源 RedRSI-RL：多 Agent 自进化优化后训练 Infra，吞吐最高提升 3.18×</title>
-<link>https://forum.trae.cn/t/topic/611985</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611985</guid>
-<pubDate>Sat, 12 Dec 2026 08:11:58 +0000</pubDate>
-<category>AI充电站</category>
-<description>小红书 RedRSI 团队联合上海交通大学、北京大学、电子科技大学开源 RedRSI-RL，一套面向后训练与 RL 基础设施的递归自我改进框架。它通过跨任务经验记忆、多Agent协作的自进化并行编排与引擎内热调优控制面，在 H800、H20…</description>
 </item>
 </channel>
 </rss>
