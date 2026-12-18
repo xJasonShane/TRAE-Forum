@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 17 Dec 2026 23:28:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:45:21 +0000</lastBuildDate>
+<item>
+<title>Arena工具使用指数榜单更新</title>
+<link>https://forum.trae.cn/t/topic/614655</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/614655</guid>
+<pubDate>Fri, 18 Dec 2026 04:16:03 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>请加入抵制Electron组织！</title>
 <link>https://forum.trae.cn/t/topic/614481</link>
@@ -432,14 +440,6 @@ VSCode 版本: 1.107.1
 <pubDate>Sat, 12 Dec 2026 08:11:58 +0000</pubDate>
 <category>AI充电站</category>
 <description>小红书 RedRSI 团队联合上海交通大学、北京大学、电子科技大学开源 RedRSI-RL，一套面向后训练与 RL 基础设施的递归自我改进框架。它通过跨任务经验记忆、多Agent协作的自进化并行编排与引擎内热调优控制面，在 H800、H20…</description>
-</item>
-<item>
-<title>月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配</title>
-<link>https://forum.trae.cn/t/topic/611984</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/611984</guid>
-<pubDate>Sat, 12 Dec 2026 08:11:02 +0000</pubDate>
-<category>AI充电站</category>
-<description>在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atl…</description>
 </item>
 </channel>
 </rss>
