@@ -5,7 +5,24 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sun, 20 Dec 2026 00:36:22 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:47:44 +0000</lastBuildDate>
+<item>
+<title>对比一下我本地的AI编程工具的待机内存耗费情况</title>
+<link>https://forum.trae.cn/t/topic/615371</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/615371</guid>
+<pubDate>Sun, 20 Dec 2026 03:11:12 +0000</pubDate>
+<category>互动交流</category>
+<description>首先声明两条本地环境，其一是本地对比并不全面，只取决于我有什么；其二是所有软件均冷启后无任何操作，无任何执行中任务情况下的内存对比。 
+
+
+TRAE【495.4M ± 25M】 
+ 
+
+
+WorkBuddy【229.6M ± 55M】 
+ 
+…</description>
+</item>
 <item>
 <title>谷歌 Gemini Helium 跑分出炉：智能指数追平 Claude Opus 5.5，单项成本约三分之一</title>
 <link>https://forum.trae.cn/t/topic/615175</link>
@@ -430,18 +447,6 @@ DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代�
 <pubDate>Sun, 13 Dec 2026 05:47:18 +0000</pubDate>
 <category>互动交流</category>
 <description>Electron框架利弊很明显，在AI大时代，它可以很快构建出桌面端程序，并且相对而言UI也说得过去，但是它的弊端也是众多用户无法接受的臃肿，一个页面起步几十M，大一点的2~300M不在话下，明明只是简单的页面也因为内置的框架束缚，包裹着内…</description>
-</item>
-<item>
-<title>GPT-6.3 Astra真实世界Agent盲测榜数据已出</title>
-<link>https://forum.trae.cn/t/topic/612172</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612172</guid>
-<pubDate>Sun, 13 Dec 2026 01:31:19 +0000</pubDate>
-<category>AI充电站</category>
-<description>Agent Arena 综合指数第 2 名
-编程指数第 2 名
-工作指数第 2 名
-多模态指数第 2 名
-对话指数第 5 名</description>
 </item>
 </channel>
 </rss>
