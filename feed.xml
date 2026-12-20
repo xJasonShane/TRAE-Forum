@@ -5,7 +5,16 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sun, 20 Dec 2026 07:47:44 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 14:12:01 +0000</lastBuildDate>
+<item>
+<title>【UI设计分享】FrameTale丨一个本地剪辑软件UI设计思路截图展示</title>
+<link>https://forum.trae.cn/t/topic/615550</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/615550</guid>
+<pubDate>Sun, 20 Dec 2026 07:55:28 +0000</pubDate>
+<category>技巧分享</category>
+<description>前一段时间因为实在忍受不了剪映软件的臃肿与不自在感，所以打算用Rust端(也是前阵子终于决心弃用Electron)自己搓一个剪辑软件，核心还是为了解决自己的需求，按照以往惯例会进行开源，也不为了赚什么钱。 
+刚刚在整理电脑中的资料时看到了这…</description>
+</item>
 <item>
 <title>对比一下我本地的AI编程工具的待机内存耗费情况</title>
 <link>https://forum.trae.cn/t/topic/615371</link>
@@ -439,14 +448,6 @@ DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代�
 <pubDate>Sun, 13 Dec 2026 10:30:41 +0000</pubDate>
 <category>AI充电站</category>
 <description></description>
-</item>
-<item>
-<title>我最终还是选择了拥抱Rust，对Electron的恨罄竹难书</title>
-<link>https://forum.trae.cn/t/topic/612246</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612246</guid>
-<pubDate>Sun, 13 Dec 2026 05:47:18 +0000</pubDate>
-<category>互动交流</category>
-<description>Electron框架利弊很明显，在AI大时代，它可以很快构建出桌面端程序，并且相对而言UI也说得过去，但是它的弊端也是众多用户无法接受的臃肿，一个页面起步几十M，大一点的2~300M不在话下，明明只是简单的页面也因为内置的框架束缚，包裹着内…</description>
 </item>
 </channel>
 </rss>
