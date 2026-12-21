@@ -5,7 +5,64 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 21 Dec 2026 04:52:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:42:37 +0000</lastBuildDate>
+<item>
+<title>DeepSeek网页端和APP正式开始收费计划，每日免费额度，超出正常按照api计费</title>
+<link>https://forum.trae.cn/t/topic/616122</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616122</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:53 +0000</pubDate>
+<category>AI充电站</category>
+<description>目前未正式上线，但已经开始测试阶段，预计近期开始正式收费。价格参考DeepSeek API。 
+也就是之前上线的DeepSeek计费框由免费改为正常计费，每日免费额度，超出后正常计费，后续还有更多收费模式。</description>
+</item>
+<item>
+<title>Hy4.1 Flash 内测中即将上线！</title>
+<link>https://forum.trae.cn/t/topic/616075</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616075</guid>
+<pubDate>Mon, 21 Dec 2026 11:00:06 +0000</pubDate>
+<category>AI充电站</category>
+<description>在日常生产力任务上，它相比 Hy4 Flash 有显著提升，同时以仅 1/12 的成本略胜 Hy4。</description>
+</item>
+<item>
+<title>Kimi-K3.2-Flash疑似明日上线</title>
+<link>https://forum.trae.cn/t/topic/616074</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616074</guid>
+<pubDate>Mon, 21 Dec 2026 10:52:05 +0000</pubDate>
+<category>AI充电站</category>
+<description>Arena出现匿名模型kinglet，符合kimi以往匿名命名逻辑，并且 Command Code 发布最新消息，明日即将上线一个新模型。</description>
+</item>
+<item>
+<title>手机壁纸风格测试，欢迎来拿~</title>
+<link>https://forum.trae.cn/t/topic/615996</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/615996</guid>
+<pubDate>Mon, 21 Dec 2026 08:24:52 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>【圣诞VibeCoding】圣诞快到了，自定义一个属于自己的圣诞树吧~</title>
+<link>https://forum.trae.cn/t/topic/615903</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/615903</guid>
+<pubDate>Mon, 21 Dec 2026 05:43:50 +0000</pubDate>
+<category>案例与作品</category>
+<description>作品介绍：前往作品网站，自定义元素设计属于自己的圣诞树，支持导出图片~ 
+成果展示： 
+  
+ 
+ 
+制作过程： 
+一轮直出mvp项目，后续进行简单优化部署上线~ 
+ 
+体验方式： ChristmasTree丨圣诞树</description>
+</item>
+<item>
+<title>DeepSeek公开官方机房和 API 的真实运行数据</title>
+<link>https://forum.trae.cn/t/topic/615893</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/615893</guid>
+<pubDate>Mon, 21 Dec 2026 05:07:54 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>劲牌公司承诺不因 AI 减员：每周 4.5 天工作制、全员年涨薪 6000 元</title>
 <link>https://forum.trae.cn/t/topic/615866</link>
@@ -397,57 +454,6 @@ GGUF：https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-G…</description
 
 右侧工牌除了UI设计外，无其他功能价值，却占用1//3的空间成本，像是不知道塞啥，强行放了一个工牌进去。对于IM链接这个功能和工牌的UI逻辑不统一，用户寻找成本高。 
   …</description>
-</item>
-<item>
-<title>DeepSeek-V4.1-Flash-1214已发布！</title>
-<link>https://forum.trae.cn/t/topic/612854</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612854</guid>
-<pubDate>Mon, 14 Dec 2026 11:59:36 +0000</pubDate>
-<category>AI充电站</category>
-<description>DeepSeek-V4.1-Flash-1214 更新
-DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模…</description>
-</item>
-<item>
-<title>豆包Seed-2.2-Preview已现身豆包工作</title>
-<link>https://forum.trae.cn/t/topic/612750</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612750</guid>
-<pubDate>Mon, 14 Dec 2026 07:30:19 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>记录我第一个Rust出的MVP软件，Electron我们分手了~</title>
-<link>https://forum.trae.cn/t/topic/612729</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612729</guid>
-<pubDate>Mon, 14 Dec 2026 06:47:10 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>今年冬天终于不是我一个人了</title>
-<link>https://forum.trae.cn/t/topic/612712</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612712</guid>
-<pubDate>Mon, 14 Dec 2026 05:50:05 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>MiniMax M4 Highspeed上线API，200+tok/s</title>
-<link>https://forum.trae.cn/t/topic/612689</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612689</guid>
-<pubDate>Mon, 14 Dec 2026 05:18:38 +0000</pubDate>
-<category>AI充电站</category>
-<description>MiniMax M4 Highspeed：开启2倍速体验
-今天，我们正式上线高速版模型 MiniMax M4 Highspeed，在等同于 M4 旗舰版的智能水平下，我们为大家提供更快速的体验，以及高速版模型中最具竞争力的价格。 
-…</description>
-</item>
-<item>
-<title>MiniMax M Plan 订阅上线 DeepSeek Flash 模型</title>
-<link>https://forum.trae.cn/t/topic/612331</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/612331</guid>
-<pubDate>Sun, 13 Dec 2026 10:46:22 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
 </item>
 </channel>
 </rss>
