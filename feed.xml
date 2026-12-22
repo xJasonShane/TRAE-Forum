@@ -5,7 +5,64 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 22 Dec 2026 06:07:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:41:21 +0000</lastBuildDate>
+<item>
+<title>【TRAE】Kimi-K3.2-Flash已上线，积分倍率0.13x</title>
+<link>https://forum.trae.cn/t/topic/616460</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616460</guid>
+<pubDate>Tue, 22 Dec 2026 11:22:55 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>渐渐地，身边人越来越少</title>
+<link>https://forum.trae.cn/t/topic/616455</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616455</guid>
+<pubDate>Tue, 22 Dec 2026 10:23:21 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>腾讯混元发布 Hy World 3，可将文本或图像转为可探索、可编辑的 3D 世界。</title>
+<link>https://forum.trae.cn/t/topic/616443</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616443</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:49 +0000</pubDate>
+<category>AI充电站</category>
+<description>认识 Hy World 3。将文本或图像转化为可探索、可编辑的 3D 世界。 
+我们生成一张 8K 全景图，并合成新的视角。相机索引 RoPE 帮助模型识别之前见过的视角，即使相隔数百帧也依然有效。一次前向传播即可生成初始的 3D 高斯场景…</description>
+</item>
+<item>
+<title>关于国内各模型厂商名义上泛化测试，但实际上特化harness的思考🤔</title>
+<link>https://forum.trae.cn/t/topic/616437</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616437</guid>
+<pubDate>Tue, 22 Dec 2026 09:44:11 +0000</pubDate>
+<category>互动交流</category>
+<description>最近一个月，前有minimax特化自家harness，今天kimi也有明显的特化迹象。 
+也就是说这些模型发布，基准测试公布是cc测的，但是在实际体验时会发现用自家harness效果才是基准测试的效果，只要换了harness效果就会腰斩，例…</description>
+</item>
+<item>
+<title>Kimi K3.2 Flash模型各大评分排行榜均已出</title>
+<link>https://forum.trae.cn/t/topic/616323</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616323</guid>
+<pubDate>Tue, 22 Dec 2026 06:27:25 +0000</pubDate>
+<category>AI充电站</category>
+<description>AA智能榜43分，与Kimi K3.1 Pro和MiniMax-M4持平 
+  
+Arena前端盲测榜全球第五，跃升20名 
+  
+ 
+前端帕累托前沿 
+  
+官方基准测试</description>
+</item>
+<item>
+<title>Opus5.6动态鹈鹕测试</title>
+<link>https://forum.trae.cn/t/topic/616321</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616321</guid>
+<pubDate>Tue, 22 Dec 2026 06:17:52 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>Kimi K3.2 Flash前端盲测榜已出，全球第五</title>
 <link>https://forum.trae.cn/t/topic/616307</link>
@@ -395,61 +452,6 @@ Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大�
 <pubDate>Tue, 15 Dec 2026 04:01:00 +0000</pubDate>
 <category>AI充电站</category>
 <description>Arena 将 Arena Safety Leaderboard 扩展至专有模型，榜单覆盖 15 家实验室的 39 个模型，包括 17 个专有模型和 22 个开放权重模型。Arena 称，评测从 18 万次 Agent Arena 真实会话…</description>
-</item>
-<item>
-<title>字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理</title>
-<link>https://forum.trae.cn/t/topic/613165</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613165</guid>
-<pubDate>Tue, 15 Dec 2026 03:59:51 +0000</pubDate>
-<category>AI充电站</category>
-<description>字节跳动发布 3D 生成模型 Seed3D 3.0，提供五档几何精度，最高支持 4K 几何分辨率，纹理分辨率可选 4K 或 8K。 
-该模型支持输入 1 至 6 张多视角参考图，生成物体的几何结构和纹理，以还原不同角度的细节。Seed3D …</description>
-</item>
-<item>
-<title>腾讯混元发布语音识别模型 Hy ASR 3.0</title>
-<link>https://forum.trae.cn/t/topic/613164</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613164</guid>
-<pubDate>Tue, 15 Dec 2026 03:59:35 +0000</pubDate>
-<category>AI充电站</category>
-<description>腾讯混元发布语音识别模型 Hy ASR 3.0，可识别普通话、英语和多种汉语方言，结合上下文区分同音词，并覆盖长录音、嘈杂环境等场景。 
-该模型支持 9 大汉语方言大区，含 8 个官话次片区。腾讯称，在公开数据集及内部业务评测中，模型的普通…</description>
-</item>
-<item>
-<title>商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作</title>
-<link>https://forum.trae.cn/t/topic/613163</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613163</guid>
-<pubDate>Tue, 15 Dec 2026 03:58:44 +0000</pubDate>
-<category>AI充电站</category>
-<description>商汤发布多模态模型 SenseNova 6.9 Flash，支持构建 3D 场景和通过代码生成视频。 
-借助 Three.js 与商汤 Seko内测版 3D 导演台，该模型可将剧本动作转为三维预演，供创作者调整人物走位与镜头。 
-商汤称，该…</description>
-</item>
-<item>
-<title>DeepSeek-V4.1-Flash-1214盲测榜分数已出</title>
-<link>https://forum.trae.cn/t/topic/613129</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613129</guid>
-<pubDate>Tue, 15 Dec 2026 03:02:10 +0000</pubDate>
-<category>AI充电站</category>
-<description>WebDev总榜 
-  
-WebDev开源榜</description>
-</item>
-<item>
-<title>Unsloth AI已完成DeepSeek V4.1-Flash-1214量化工作，64G内存实验成功</title>
-<link>https://forum.trae.cn/t/topic/613128</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613128</guid>
-<pubDate>Tue, 15 Dec 2026 03:00:15 +0000</pubDate>
-<category>AI充电站</category>
-<description>指南：https://unsloth.ai/docs/models/deepseek-v4.1-flash 
-GGUF：https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-G…</description>
-</item>
-<item>
-<title>fal 上线 PixVerse V7 视频生成模型</title>
-<link>https://forum.trae.cn/t/topic/613127</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613127</guid>
-<pubDate>Tue, 15 Dec 2026 02:58:36 +0000</pubDate>
-<category>AI充电站</category>
-<description>单次可生成最长 60 秒的连续视频，最高 2K，并带原生音频。 可从文本提示词、单张图片，或最多 30 张参考图配合视频和音频开始生成。</description>
 </item>
 </channel>
 </rss>
