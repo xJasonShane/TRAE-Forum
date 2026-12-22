@@ -5,7 +5,31 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 21 Dec 2026 22:53:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:07:25 +0000</lastBuildDate>
+<item>
+<title>Kimi K3.2 Flash前端盲测榜已出，全球第五</title>
+<link>https://forum.trae.cn/t/topic/616307</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616307</guid>
+<pubDate>Tue, 22 Dec 2026 05:25:40 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>Kimi k3.2 flash算是在Godot中合格了</title>
+<link>https://forum.trae.cn/t/topic/616303</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616303</guid>
+<pubDate>Tue, 22 Dec 2026 04:12:31 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>Kimi K3.2 Flash正式发布</title>
+<link>https://forum.trae.cn/t/topic/616273</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/616273</guid>
+<pubDate>Tue, 22 Dec 2026 02:45:49 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>DeepSeek网页端和APP正式开始收费计划，每日免费额度，超出正常按照api计费</title>
 <link>https://forum.trae.cn/t/topic/616122</link>
@@ -426,34 +450,6 @@ GGUF：https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-G…</description
 <pubDate>Tue, 15 Dec 2026 02:58:36 +0000</pubDate>
 <category>AI充电站</category>
 <description>单次可生成最长 60 秒的连续视频，最高 2K，并带原生音频。 可从文本提示词、单张图片，或最多 30 张参考图配合视频和音频开始生成。</description>
-</item>
-<item>
-<title>ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验</title>
-<link>https://forum.trae.cn/t/topic/613125</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613125</guid>
-<pubDate>Tue, 15 Dec 2026 02:57:20 +0000</pubDate>
-<category>AI充电站</category>
-<description>OpenAI已将此前独立的 Work智能体功能整合进常规 ChatGPT 界面，取消 Chat 与 Work 标签页，系统会按请求自动提升推理级别。更新正面向 Plus、Pro 和 Business 套餐全球推出，企业版预计未来几周获得。P…</description>
-</item>
-<item>
-<title>可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频</title>
-<link>https://forum.trae.cn/t/topic/613124</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613124</guid>
-<pubDate>Tue, 15 Dec 2026 02:56:12 +0000</pubDate>
-<category>AI充电站</category>
-<description>可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本…</description>
-</item>
-<item>
-<title>Agent Team能力测评丨对于优点，我更想聊聊缺点。</title>
-<link>https://forum.trae.cn/t/topic/613120</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613120</guid>
-<pubDate>Tue, 15 Dec 2026 02:52:30 +0000</pubDate>
-<category>技巧分享</category>
-<description>注：本文主要关注缺点和负面功能，优点方面其他用户基本都会介绍。 
-
-
-右侧工牌除了UI设计外，无其他功能价值，却占用1//3的空间成本，像是不知道塞啥，强行放了一个工牌进去。对于IM链接这个功能和工牌的UI逻辑不统一，用户寻找成本高。 
-  …</description>
 </item>
 </channel>
 </rss>
