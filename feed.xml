@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Wed, 23 Dec 2026 11:17:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:51:37 +0000</lastBuildDate>
+<item>
+<title>蚂蚁 inclusionAI 开源 Agent-Venus 多模态 MoE 智能体模型（125BA6B 与 35BA3B）</title>
+<link>https://forum.trae.cn/t/topic/617086</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/617086</guid>
+<pubDate>Wed, 23 Dec 2026 11:30:26 +0000</pubDate>
+<category>AI充电站</category>
+<description>蚂蚁集团 Venus Team 在 GitHub 发布 Agent-Venus 多模态 MoE 智能体模型家族，含 125BA6B（基于 Qwen3.8-Flash-Next）和 35BA3B（基于 Qwen4-35B-A3B）两个型号，采…</description>
+</item>
 <item>
 <title>有擅长UI的佬帮助反推提示词的么</title>
 <link>https://forum.trae.cn/t/topic/616786</link>
@@ -443,14 +451,6 @@ Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大�
 <guid isPermaLink="true">https://forum.trae.cn/t/topic/613323</guid>
 <pubDate>Tue, 15 Dec 2026 08:28:39 +0000</pubDate>
 <category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Hy3D 3.6 flash 上线：生成更快，创作更省</title>
-<link>https://forum.trae.cn/t/topic/613315</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613315</guid>
-<pubDate>Tue, 15 Dec 2026 08:16:31 +0000</pubDate>
-<category>AI充电站</category>
 <description></description>
 </item>
 </channel>
