@@ -5,7 +5,32 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 24 Dec 2026 08:32:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:07:11 +0000</lastBuildDate>
+<item>
+<title>2026年度科技与AI圈大事记一览图</title>
+<link>https://forum.trae.cn/t/topic/617891</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/617891</guid>
+<pubDate>Thu, 24 Dec 2026 13:10:45 +0000</pubDate>
+<category>互动交流</category>
+<description>注：图源见图内标记 
+在线版： 2026 科技与 AI 大事记 · 大小马聊科技</description>
+</item>
+<item>
+<title>【绝区零】色彩游戏LoRA模型画风微调测试</title>
+<link>https://forum.trae.cn/t/topic/617785</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/617785</guid>
+<pubDate>Thu, 24 Dec 2026 10:11:04 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
+<item>
+<title>OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练</title>
+<link>https://forum.trae.cn/t/topic/617760</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/617760</guid>
+<pubDate>Thu, 24 Dec 2026 09:52:03 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>腾讯 QClaw 微信远程办公 AI 助手今日正式停运</title>
 <link>https://forum.trae.cn/t/topic/617495</link>
@@ -423,35 +448,6 @@ Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大�
 <pubDate>Wed, 16 Dec 2026 05:52:20 +0000</pubDate>
 <category>AI充电站</category>
 <description>Google DeepMind发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz …</description>
-</item>
-<item>
-<title>Google DeepMind 发布 Gemini Decision 2 决策模型</title>
-<link>https://forum.trae.cn/t/topic/613738</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613738</guid>
-<pubDate>Wed, 16 Dec 2026 05:51:31 +0000</pubDate>
-<category>AI充电站</category>
-<description>以下五个领域的实际提升最为显著： 
-
-长上下文文档与转录文本评估：更强的推理能力让你可以在单次请求中对最长 256K token 的合同、PDF 和多轮智能体历史记录运行数十项合规与评分标准检查。
-图像与视频判断：更强的视觉定位和…</description>
-</item>
-<item>
-<title>面具已摘，你猜到了么？Kuka揭晓Coze-2.2-Turbo！</title>
-<link>https://forum.trae.cn/t/topic/613706</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613706</guid>
-<pubDate>Wed, 16 Dec 2026 04:28:28 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>DeepSeek V4.1 Flash 1214各排行榜数据更新</title>
-<link>https://forum.trae.cn/t/topic/613657</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613657</guid>
-<pubDate>Wed, 16 Dec 2026 02:49:31 +0000</pubDate>
-<category>AI充电站</category>
-<description>AA榜 
-  
-帕累托前沿</description>
 </item>
 </channel>
 </rss>
