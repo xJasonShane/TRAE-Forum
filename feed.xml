@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 25 Dec 2026 05:20:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:39:35 +0000</lastBuildDate>
+<item>
+<title>AA智能榜最新40分标准线模型排行</title>
+<link>https://forum.trae.cn/t/topic/618406</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/618406</guid>
+<pubDate>Fri, 25 Dec 2026 05:33:47 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>2026年度科技与AI圈大事记一览图</title>
 <link>https://forum.trae.cn/t/topic/617891</link>
@@ -440,14 +448,6 @@ Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大�
 <pubDate>Wed, 16 Dec 2026 06:20:45 +0000</pubDate>
 <category>AI充电站</category>
 <description>字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考…</description>
-</item>
-<item>
-<title>Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作</title>
-<link>https://forum.trae.cn/t/topic/613740</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613740</guid>
-<pubDate>Wed, 16 Dec 2026 05:52:20 +0000</pubDate>
-<category>AI充电站</category>
-<description>Google DeepMind发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz …</description>
 </item>
 </channel>
 </rss>
