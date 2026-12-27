@@ -5,7 +5,16 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sun, 27 Dec 2026 05:03:23 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:54:39 +0000</lastBuildDate>
+<item>
+<title>【UI设计 #1】每周一个UI概念设计，改善我自己的审美癌</title>
+<link>https://forum.trae.cn/t/topic/619577</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/619577</guid>
+<pubDate>Sun, 27 Dec 2026 11:43:04 +0000</pubDate>
+<category>案例与作品</category>
+<description>我的审美癌越来越严重了，所以打算一周出一套自己调优的UI设计稿，看看一段时间后，我的审美会不会得到改善~ 
+#1 移动端待办清单APP</description>
+</item>
 <item>
 <title>AA智能榜最新40分标准线模型排行</title>
 <link>https://forum.trae.cn/t/topic/618406</link>
@@ -440,14 +449,6 @@ Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大�
 <pubDate>Wed, 16 Dec 2026 06:49:47 +0000</pubDate>
 <category>AI充电站</category>
 <description>字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时…</description>
-</item>
-<item>
-<title>字节跳动发布 Seedance 2.6 视频生成模型</title>
-<link>https://forum.trae.cn/t/topic/613748</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613748</guid>
-<pubDate>Wed, 16 Dec 2026 06:20:45 +0000</pubDate>
-<category>AI充电站</category>
-<description>字节跳动火山引擎在 2026 火山引擎原动力大会上正式推出 Seedance 2.6 视频生成模型，号称是能力覆盖最全面、表现最均衡的新一代 SOTA 视频生成模型。新版本在多模态任务、基础稳定性、专业视频质量与创意发挥四方面升级，强化参考…</description>
 </item>
 </channel>
 </rss>
