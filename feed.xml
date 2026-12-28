@@ -5,7 +5,31 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Mon, 28 Dec 2026 05:37:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:59:00 +0000</lastBuildDate>
+<item>
+<title>《人工智能法（草案）》提请十四届全国人大常委会初次审议</title>
+<link>https://forum.trae.cn/t/topic/624837</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/624837</guid>
+<pubDate>Mon, 28 Dec 2026 12:22:39 +0000</pubDate>
+<category>AI充电站</category>
+<description>《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级…</description>
+</item>
+<item>
+<title>蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0</title>
+<link>https://forum.trae.cn/t/topic/624817</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/624817</guid>
+<pubDate>Mon, 28 Dec 2026 12:22:22 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>预言正确率100%的PM大佬发布明日Grok新模型预告，年终礼物AA评分60分</title>
+<link>https://forum.trae.cn/t/topic/623743</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/623743</guid>
+<pubDate>Mon, 28 Dec 2026 11:48:55 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>【UI设计 #1】每周一个UI概念设计，改善我自己的审美癌</title>
 <link>https://forum.trae.cn/t/topic/619577</link>
@@ -424,31 +448,6 @@ Gemini L…</description>
 <category>AI充电站</category>
 <description>字节跳动的 Seed-2.2-turbo 刚刚登陆 Code Arena: WebDev，以 1672 分登场，较 Seed2.1 Pro Preview 提升了 155 分（排名从第 80 名升至第 25 名）！ 
 Seed-2.2-tu…</description>
-</item>
-<item>
-<title>抖音兴趣卡已支持挂载在个人主页</title>
-<link>https://forum.trae.cn/t/topic/613886</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613886</guid>
-<pubDate>Wed, 16 Dec 2026 09:22:09 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>TRAE 匿名模型 Kuka-T 身份揭晓！Coze-2.2-Turbo</title>
-<link>https://forum.trae.cn/t/topic/613801</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613801</guid>
-<pubDate>Wed, 16 Dec 2026 07:12:37 +0000</pubDate>
-<category>AI充电站</category>
-<description>Kuka-T 是火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。 
-Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大方向进行专项优化，全面提升数据分析、代码开发及 Agent 任…</description>
-</item>
-<item>
-<title>字节跳动发布豆包世界模型 Seed-World 1.0 Preview</title>
-<link>https://forum.trae.cn/t/topic/613779</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/613779</guid>
-<pubDate>Wed, 16 Dec 2026 06:49:47 +0000</pubDate>
-<category>AI充电站</category>
-<description>字节跳动在火山引擎原动力大会上正式发布豆包世界模型 Seed-World 1.0 Preview，这是字节世界模型的首次官方亮相，目前仍为预览版本。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时…</description>
 </item>
 </channel>
 </rss>
