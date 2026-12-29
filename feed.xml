@@ -5,7 +5,27 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 29 Dec 2026 00:35:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:18:02 +0000</lastBuildDate>
+<item>
+<title>Unsloth AI组织发布目前最强Qwen4 GGUF模型</title>
+<link>https://forum.trae.cn/t/topic/633555</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/633555</guid>
+<pubDate>Tue, 29 Dec 2026 06:21:05 +0000</pubDate>
+<category>AI充电站</category>
+<description>今天，我们发布了最强的 Qwen4 GGUF 版本！ 
+隆重推出 Unsloth Dynamic v3.5 
+我们的 Qwen4 35B GGUF 版本在 Terminal Bench 4.1、DeepSWE 等多项基准测试中表现领先。思考…</description>
+</item>
+<item>
+<title>MAGI-2 基础模型现已开源！</title>
+<link>https://forum.trae.cn/t/topic/633296</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/633296</guid>
+<pubDate>Tue, 29 Dec 2026 06:13:10 +0000</pubDate>
+<category>AI充电站</category>
+<description>这是一款拥有 4820 亿参数的前沿视频生成模型，每个 token 约有 270 亿参数处于激活状态。 
+GitHub: https://github.com/SandAI-org/MAGI-2 
+Hugging Face: https:/…</description>
+</item>
 <item>
 <title>《人工智能法（草案）》提请十四届全国人大常委会初次审议</title>
 <link>https://forum.trae.cn/t/topic/624837</link>
@@ -431,23 +451,6 @@ Gemini L…</description>
 <pubDate>Thu, 17 Dec 2026 04:54:42 +0000</pubDate>
 <category>互动交流</category>
 <description></description>
-</item>
-<item>
-<title>Arena 3D榜单已更新GPT-6.3 Astra (Max) 以 2070 分登顶</title>
-<link>https://forum.trae.cn/t/topic/614160</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614160</guid>
-<pubDate>Thu, 17 Dec 2026 02:47:14 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>Seed-2.2-Turbo盲测榜已出</title>
-<link>https://forum.trae.cn/t/topic/614158</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614158</guid>
-<pubDate>Thu, 17 Dec 2026 02:45:54 +0000</pubDate>
-<category>AI充电站</category>
-<description>字节跳动的 Seed-2.2-turbo 刚刚登陆 Code Arena: WebDev，以 1672 分登场，较 Seed2.1 Pro Preview 提升了 155 分（排名从第 80 名升至第 25 名）！ 
-Seed-2.2-tu…</description>
 </item>
 </channel>
 </rss>
