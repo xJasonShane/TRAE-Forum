@@ -5,7 +5,61 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Wed, 30 Dec 2026 05:42:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:55:16 +0000</lastBuildDate>
+<item>
+<title>Poteto土豆姐AI 智能体配置资料分享</title>
+<link>https://forum.trae.cn/t/topic/642162</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642162</guid>
+<pubDate>Wed, 30 Dec 2026 11:55:17 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>网传DeepSeek-V4.1-Pro已经开始内测，预计下周发布</title>
+<link>https://forum.trae.cn/t/topic/642160</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642160</guid>
+<pubDate>Wed, 30 Dec 2026 11:37:53 +0000</pubDate>
+<category>互动交流</category>
+<description>网传图片，看看就行，别当真</description>
+</item>
+<item>
+<title>啊～我的马克杯不小心摔碎了</title>
+<link>https://forum.trae.cn/t/topic/642149</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642149</guid>
+<pubDate>Wed, 30 Dec 2026 09:41:13 +0000</pubDate>
+<category>互动交流</category>
+<description>但是我还有4个全新的:face_with_peeking_eye:</description>
+</item>
+<item>
+<title>Qwen-Image-3.5正式发布，图像编辑与生成一体化，百轮操作稳如初</title>
+<link>https://forum.trae.cn/t/topic/642124</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642124</guid>
+<pubDate>Wed, 30 Dec 2026 08:11:38 +0000</pubDate>
+<category>AI充电站</category>
+<description>:+1: 改得稳：百轮编辑稳定如初 
+传统编辑模型往往在连续修改3到5轮后，就出现画质衰减、文字糊化或主体漂移。Qwen-Image-3.5 把像素级一致性保持做到了百轮以上，只动该动的那一笔，其余区域历经上百轮依然清晰锐利。 
+…</description>
+</item>
+<item>
+<title>【第五期结营作业】TRAE + Remotion给我的ModelVault软件做了一个简单宣传片</title>
+<link>https://forum.trae.cn/t/topic/642094</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642094</guid>
+<pubDate>Wed, 30 Dec 2026 05:56:05 +0000</pubDate>
+<category>官方训练营</category>
+<description>一、视频基本介绍 
+视频名称：ModelVault丨模匣软件宣传片 
+视频介绍：TRAE + Remotion使用deepseek模型为ModelVault软件从基础功能到核心页面展示的简易宣传片，主要介绍扫描并自动分类（Checkpoin…</description>
+</item>
+<item>
+<title>【第五期结营作业】TRAE + Remotion给我的ModelVault软件做了一个简单宣传片</title>
+<link>https://forum.trae.cn/t/topic/642093</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642093</guid>
+<pubDate>Wed, 30 Dec 2026 05:55:54 +0000</pubDate>
+<category>官方训练营</category>
+<description>一、视频基本介绍 
+视频名称：ModelVault丨模匣软件宣传片 
+视频介绍：TRAE + Remotion使用deepseek模型为ModelVault软件从基础功能到核心页面展示的简易宣传片，主要介绍扫描并自动分类（Checkpoin…</description>
+</item>
 <item>
 <title>DeepMind 遭到攻击，Gemini 4 Hydrogen 和 Gemini 4 Carbon代码副本遭泄露</title>
 <link>https://forum.trae.cn/t/topic/642060</link>
@@ -400,57 +454,6 @@ VSCode 版本: 1.107.1
 <pubDate>Thu, 17 Dec 2026 11:50:23 +0000</pubDate>
 <category>AI充电站</category>
 <description>火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，…</description>
-</item>
-<item>
-<title>关于我从 Electron 重构为 Tauri 2的审计报告看不完这件事</title>
-<link>https://forum.trae.cn/t/topic/614395</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614395</guid>
-<pubDate>Thu, 17 Dec 2026 11:35:10 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>2026AI太阳系全景图</title>
-<link>https://forum.trae.cn/t/topic/614393</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614393</guid>
-<pubDate>Thu, 17 Dec 2026 11:29:20 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>Seedream5.5 &amp; Hy-image-3.5正式版，满血版提示词测试</title>
-<link>https://forum.trae.cn/t/topic/614330</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614330</guid>
-<pubDate>Thu, 17 Dec 2026 08:40:46 +0000</pubDate>
-<category>互动交流</category>
-<description>注：双图中左侧为Seedream5.5，右侧为Hy-image-3.5正式版；或无水印为Seedream5.5，有水印为Hy-image-3.5正式版(hy没有会员体系) 
-
-日系艺术摄影，极端特写镜头，捕捉一位长相秀丽的亚洲女性脸部局部特…</description>
-</item>
-<item>
-<title>Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1</title>
-<link>https://forum.trae.cn/t/topic/614318</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614318</guid>
-<pubDate>Thu, 17 Dec 2026 08:18:28 +0000</pubDate>
-<category>AI充电站</category>
-<description>Gemini Live 1：我们新一代生产级实时对话模型，可在全球范围内为语音智能体提供支持，覆盖 70 多种语言和 2000 多种音色；升级后具备更强的多语言任务完成能力，在思考并执行多步工具调用时旁白也更流畅。
-Gemini L…</description>
-</item>
-<item>
-<title>腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型</title>
-<link>https://forum.trae.cn/t/topic/614304</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614304</guid>
-<pubDate>Thu, 17 Dec 2026 08:06:17 +0000</pubDate>
-<category>AI充电站</category>
-<description>腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元…</description>
-</item>
-<item>
-<title>TRAE CLI已开放和支持个人用户</title>
-<link>https://forum.trae.cn/t/topic/614295</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614295</guid>
-<pubDate>Thu, 17 Dec 2026 07:50:30 +0000</pubDate>
-<category>AI充电站</category>
-<description>立即下载 | TRAE - The Real AI Engineer</description>
 </item>
 </channel>
 </rss>
