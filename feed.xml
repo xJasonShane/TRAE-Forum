@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Tue, 29 Dec 2026 23:17:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:42:29 +0000</lastBuildDate>
+<item>
+<title>DeepMind 遭到攻击，Gemini 4 Hydrogen 和 Gemini 4 Carbon代码副本遭泄露</title>
+<link>https://forum.trae.cn/t/topic/642060</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642060</guid>
+<pubDate>Wed, 30 Dec 2026 02:49:09 +0000</pubDate>
+<category>AI充电站</category>
+<description>2026 年 12 月 24 日和 25 日，谷歌在托管 Gemini 模型的独立云测试环境中遭遇了网络入侵。攻击者利用了员工凭证漏洞，获取了两个广泛可用的 AI 模型版本——Gemini 4 Hydrogen 和 Gemini 4 …</description>
+</item>
 <item>
 <title>Unsloth AI组织发布目前最强Qwen4 GGUF模型</title>
 <link>https://forum.trae.cn/t/topic/633555</link>
@@ -443,14 +451,6 @@ Gemini L…</description>
 <pubDate>Thu, 17 Dec 2026 07:50:30 +0000</pubDate>
 <category>AI充电站</category>
 <description>立即下载 | TRAE - The Real AI Engineer</description>
-</item>
-<item>
-<title>总算支持自定义模型自动检索模型ID功能了，半年前的需求落地了</title>
-<link>https://forum.trae.cn/t/topic/614207</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614207</guid>
-<pubDate>Thu, 17 Dec 2026 04:54:42 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
 </item>
 </channel>
 </rss>
