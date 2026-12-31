@@ -5,7 +5,56 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 31 Dec 2026 02:20:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:00:58 +0000</lastBuildDate>
+<item>
+<title>Grok 5模型踪迹初显，部分基准测试出现，内测项目现身</title>
+<link>https://forum.trae.cn/t/topic/642399</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642399</guid>
+<pubDate>Thu, 31 Dec 2026 10:29:34 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
+<item>
+<title>我个人自研的大语言模型正式发布，达到全球前列！</title>
+<link>https://forum.trae.cn/t/topic/642303</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642303</guid>
+<pubDate>Thu, 31 Dec 2026 04:24:57 +0000</pubDate>
+<category>互动交流</category>
+<description>如有雷同，纯属巧合~</description>
+</item>
+<item>
+<title>Fireworks 疑似泄露 Kimi K3.2 Flash 参数量</title>
+<link>https://forum.trae.cn/t/topic/642286</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642286</guid>
+<pubDate>Thu, 31 Dec 2026 03:23:28 +0000</pubDate>
+<category>AI充电站</category>
+<description>Fireworks 上线了月之暗面的多模态推理模型 Kimi K3.2 Flash，支持文本和图像输入，提供 100 万 token 上下文。用户可通过 Fireworks 的 serverless API 和 Nexus 调用。有用户称，…</description>
+</item>
+<item>
+<title>三呆科技发布视频生成模型 MAGI-2.5</title>
+<link>https://forum.trae.cn/t/topic/642285</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642285</guid>
+<pubDate>Thu, 31 Dec 2026 03:22:21 +0000</pubDate>
+<category>AI充电站</category>
+<description>三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用。新模型支持混合输入图片、视频和音频，单次参考素材上限从 20 个增至 70 个。在全能参考模式下，单次最多可使用 50 张图片、10 段视频和 10 段音频。 
+三呆科技称，相比 …</description>
+</item>
+<item>
+<title>阿里巴巴发布 Qwen-Audio-4 系列语音模型</title>
+<link>https://forum.trae.cn/t/topic/642284</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642284</guid>
+<pubDate>Thu, 31 Dec 2026 03:21:50 +0000</pubDate>
+<category>AI充电站</category>
+<description>阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 支持全双工交互并能在连续对…</description>
+</item>
+<item>
+<title>Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta</title>
+<link>https://forum.trae.cn/t/topic/642283</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642283</guid>
+<pubDate>Thu, 31 Dec 2026 03:20:47 +0000</pubDate>
+<category>AI充电站</category>
+<description>Elon Musk 发文表示，新款 Grok 模型目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他同时表示，目前已向少数选定用户开放 …</description>
+</item>
 <item>
 <title>Poteto土豆姐AI 智能体配置资料分享</title>
 <link>https://forum.trae.cn/t/topic/642162</link>
@@ -398,62 +447,6 @@ WorkBuddy【229.6M ± 55M】
 <pubDate>Sat, 19 Dec 2026 03:15:23 +0000</pubDate>
 <category>AI充电站</category>
 <description>Meta发布 30B 参数稠密多模态模型Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。</description>
-</item>
-<item>
-<title>经过12小时，我终于将我的项目由Electron迁移到Tauri+Rust</title>
-<link>https://forum.trae.cn/t/topic/614868</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614868</guid>
-<pubDate>Fri, 18 Dec 2026 10:33:45 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>【简易科普】到底什么是code to video，它和视频模型生成有什么区别？</title>
-<link>https://forum.trae.cn/t/topic/614747</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614747</guid>
-<pubDate>Fri, 18 Dec 2026 07:48:50 +0000</pubDate>
-<category>AI充电站</category>
-<description>注：本文旨在用简单和易懂的内容解释，并不代表包含的技术框架和逻辑100%与本文一致，所以面向该领域初学者了解接触可以，并不适合深入该领域的高阶成员，评论指出更精细的内容或纠错十分欢迎，但不欢迎恶意评论。 
-
-叠甲完成，那么简单来说一下co…</description>
-</item>
-<item>
-<title>创建分支页面右键菜单显示层级不对</title>
-<link>https://forum.trae.cn/t/topic/614699</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614699</guid>
-<pubDate>Fri, 18 Dec 2026 05:49:11 +0000</pubDate>
-<category>问题求助</category>
-<description>你的运行环境（版本号「点击帮助-关于-复制」）： 
-
-TRAE CN 
-版本: 3.4.38 
-VSCode 版本: 1.107.1 
-提交: dacbda3984391a9ddb675b4dd85ca03ac7b94d00 
-日期: 20…</description>
-</item>
-<item>
-<title>Arena工具使用指数榜单更新</title>
-<link>https://forum.trae.cn/t/topic/614655</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614655</guid>
-<pubDate>Fri, 18 Dec 2026 04:16:03 +0000</pubDate>
-<category>AI充电站</category>
-<description></description>
-</item>
-<item>
-<title>请加入抵制Electron组织！</title>
-<link>https://forum.trae.cn/t/topic/614481</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614481</guid>
-<pubDate>Thu, 17 Dec 2026 13:41:57 +0000</pubDate>
-<category>互动交流</category>
-<description></description>
-</item>
-<item>
-<title>火山引擎上线知识引擎 veKnow，支持知识编译与企业上下文</title>
-<link>https://forum.trae.cn/t/topic/614401</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/614401</guid>
-<pubDate>Thu, 17 Dec 2026 11:50:23 +0000</pubDate>
-<category>AI充电站</category>
-<description>火山引擎宣布面向国内企业用户正式上线知识引擎 veKnow，可嫁接企业数据中台，为智能体、小程序等应用提供知识接入、管理与编译服务。veKnow 主打知识编译和企业上下文两项能力，前者可输出 LLM Wiki、知识图谱、本体模型等编译产物，…</description>
 </item>
 </channel>
 </rss>
