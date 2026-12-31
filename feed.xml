@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Thu, 31 Dec 2026 12:00:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:49:46 +0000</lastBuildDate>
+<item>
+<title>Gemini模型被盗监控录像曝光</title>
+<link>https://forum.trae.cn/t/topic/642429</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642429</guid>
+<pubDate>Thu, 31 Dec 2026 12:17:58 +0000</pubDate>
+<category>互动交流</category>
+<description></description>
+</item>
 <item>
 <title>Grok 5模型踪迹初显，部分基准测试出现，内测项目现身</title>
 <link>https://forum.trae.cn/t/topic/642399</link>
@@ -439,14 +447,6 @@ WorkBuddy【229.6M ± 55M】
 <pubDate>Sat, 19 Dec 2026 03:16:00 +0000</pubDate>
 <category>AI充电站</category>
 <description></description>
-</item>
-<item>
-<title>Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行</title>
-<link>https://forum.trae.cn/t/topic/615126</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/615126</guid>
-<pubDate>Sat, 19 Dec 2026 03:15:23 +0000</pubDate>
-<category>AI充电站</category>
-<description>Meta发布 30B 参数稠密多模态模型Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。</description>
 </item>
 </channel>
 </rss>
