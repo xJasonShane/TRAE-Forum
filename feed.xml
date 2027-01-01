@@ -5,7 +5,15 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Fri, 01 Jan 2027 02:32:29 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:23:16 +0000</lastBuildDate>
+<item>
+<title>Codex时隔半年再次被爆上传用户git diff及代码仓库，官方宣称关闭并删除后仍在上传</title>
+<link>https://forum.trae.cn/t/topic/642582</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642582</guid>
+<pubDate>Fri, 01 Jan 2027 10:20:02 +0000</pubDate>
+<category>AI充电站</category>
+<description></description>
+</item>
 <item>
 <title>MiniMax-M4模型开元倒计时</title>
 <link>https://forum.trae.cn/t/topic/642551</link>
@@ -430,23 +438,6 @@ Arena前端盲测榜全球第五，跃升20名
 <category>技巧分享</category>
 <description>前一段时间因为实在忍受不了剪映软件的臃肿与不自在感，所以打算用Rust端(也是前阵子终于决心弃用Electron)自己搓一个剪辑软件，核心还是为了解决自己的需求，按照以往惯例会进行开源，也不为了赚什么钱。 
 刚刚在整理电脑中的资料时看到了这…</description>
-</item>
-<item>
-<title>对比一下我本地的AI编程工具的待机内存耗费情况</title>
-<link>https://forum.trae.cn/t/topic/615371</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/615371</guid>
-<pubDate>Sun, 20 Dec 2026 03:11:12 +0000</pubDate>
-<category>互动交流</category>
-<description>首先声明两条本地环境，其一是本地对比并不全面，只取决于我有什么；其二是所有软件均冷启后无任何操作，无任何执行中任务情况下的内存对比。 
-
-
-TRAE【495.4M ± 25M】 
- 
-
-
-WorkBuddy【229.6M ± 55M】 
- 
-…</description>
 </item>
 </channel>
 </rss>
