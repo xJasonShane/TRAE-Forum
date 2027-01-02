@@ -5,7 +5,17 @@
 <link>https://forum.trae.cn/u/JasonShane/summary</link>
 <description>JasonShane 发布于 TRAE 官方中文社区的最新帖子</description>
 <generator>TRAE-Forum</generator>
-<lastBuildDate>Sat, 02 Jan 2027 02:30:49 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:13:36 +0000</lastBuildDate>
+<item>
+<title>是谁允许TRAE更新后修改用户配置，强制打开开机自启的？</title>
+<link>https://forum.trae.cn/t/topic/642643</link>
+<guid isPermaLink="true">https://forum.trae.cn/t/topic/642643</guid>
+<pubDate>Sat, 02 Jan 2027 05:05:06 +0000</pubDate>
+<category>问题求助</category>
+<description>@轻舟-TRAE产品经理 @CallmeCC @吹意中人 @茉莉Moly 
+我不管内部分工，既然是官方产研，那就反馈给你们 
+这不是第一次这样了，忍了这么多次，没完没了，TRAE更新完强制打开用户的开机自启设置是基于什么考虑？是哪位产品的设…</description>
+</item>
 <item>
 <title>Codex时隔半年再次被爆上传用户git diff及代码仓库，官方宣称关闭并删除后仍在上传</title>
 <link>https://forum.trae.cn/t/topic/642582</link>
@@ -429,15 +439,6 @@ Arena前端盲测榜全球第五，跃升20名
 <pubDate>Mon, 21 Dec 2026 02:20:32 +0000</pubDate>
 <category>AI充电站</category>
 <description>劲牌公司内部公布，自 2027 年 1 月 1 日起全公司推行每周 4.5 天工作制，全员年涨薪 6000 元（每月 500 元），覆盖包括退休员工在内的全体人员。公司同时承诺人员总量只增不减，不因 AI 等新技术发展而减员。</description>
-</item>
-<item>
-<title>【UI设计分享】FrameTale丨一个本地剪辑软件UI设计思路截图展示</title>
-<link>https://forum.trae.cn/t/topic/615550</link>
-<guid isPermaLink="true">https://forum.trae.cn/t/topic/615550</guid>
-<pubDate>Sun, 20 Dec 2026 07:55:28 +0000</pubDate>
-<category>技巧分享</category>
-<description>前一段时间因为实在忍受不了剪映软件的臃肿与不自在感，所以打算用Rust端(也是前阵子终于决心弃用Electron)自己搓一个剪辑软件，核心还是为了解决自己的需求，按照以往惯例会进行开源，也不为了赚什么钱。 
-刚刚在整理电脑中的资料时看到了这…</description>
 </item>
 </channel>
 </rss>
